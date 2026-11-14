@@ -35,9 +35,9 @@ export const PAPER_TIMING = { rest: 220, unfold: 1600 };
 const STAGES = {
   grip: [0, 150],       // the ball is squeezed before it is let go
   release: [110, 600],  // the hand opens and the wad springs loose
-  open: [320, 860],     // when the flaps start to swing out, first to last
-  turn: [200, 1200],    // the sheet turns square to the viewer
-  smooth: [1000, 1600],  // a palm sweeps across and presses the creases down
+  open: [280, 540],     // when the flaps start to swing out, first to last
+  turn: [160, 950],     // the sheet turns square to the viewer
+  smooth: [950, 1600],  // a palm sweeps across and presses the creases down
 } as const;
 
 const HINGES = 8;
@@ -48,7 +48,7 @@ const HINGE_PASSES = 4;
 const CAGE_PASSES = 2;
 // A flap swinging open is a damped spring: it starts slowly, swings a little
 // past where it will rest and settles. Per second.
-const SWING = { decay: 6.6, rate: 6.9 };
+const SWING = { decay: 5.0, rate: 5.2 };
 // Width of the palm's sweep, as a share of the sheet.
 const SWEEP_WIDTH = 0.24;
 
@@ -57,7 +57,7 @@ const SWEEP_WIDTH = 0.24;
 // been balled up never goes back to neat, so part of every crease stays.
 const PAPER_DEPTH = { ball: 0.07, open: 0.14, rest: 0.07 };
 // How round a fold is, as a share of the ball's radius.
-const FOLD_SOFT = 0.035;
+const FOLD_SOFT = 0.025;
 const PAPER_SHADE = { open: 0.45, rest: 0.28 };
 
 // Facet layers, coarse to fine. Each is a field of cells whose centres rise or
@@ -261,27 +261,27 @@ void main() {
   if (dot(n, v) < 0.0) n = -n;
   vec3 ink = texture(uTex, vUv).rgb;
   // The underside has no ink of its own, but the rules show faintly through.
-  vec3 paper = under ? mix(vec3(0.9, 0.893, 0.857), ink, 0.2) : ink;
-  float k = vCrumple;
+  vec3 paper = under ? mix(vec3(0.955, 0.95, 0.925), ink, 0.2) : ink;
+  // How strongly the small creases shade. Capped, so a ball of paper is not
+  // etched all over like foil.
+  float k = min(vCrumple, 0.55);
   // Neutral (exactly 1.0) for a flat sheet facing the viewer.
   float lit = dot(n, uLight) - uLight.z;
   // Paper is matte and passes light on, so a facet turned away from the
-  // light dims gently instead of going black.
-  // Turned towards it, white paper has almost nowhere brighter to go.
+  // light dims gently instead of going dark. Turned towards it, white paper
+  // has almost nowhere brighter to go.
   lit /= 1.0 + (lit < 0.0 ? -2.4 : 16.0) * lit;
-  float shade = 1.0 + lit * (0.9 + 0.45 * k);
+  float shade = 1.0 + lit * (0.62 + 0.45 * k);
   // Valleys between creases sit in shadow, ridges catch a little more light,
-  // and the rim of the ball turns away into shade.
-  shade *= 1.0 - 0.38 * k * smoothstep(0.02, -0.45, crease.x);
+  // and paper seen edge on turns away into shade.
+  shade *= 1.0 - 0.24 * k * smoothstep(0.02, -0.45, crease.x);
   shade *= 1.0 + 0.05 * k * smoothstep(0.05, 0.45, crease.x);
-  shade *= 1.0 - 0.32 * k * pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 2.0);
+  shade *= 1.0 - 0.14 * k * pow(1.0 - clamp(dot(n, v), 0.0, 1.0), 2.0);
   // The back of the sheet gets a little less light, and paper deep inside
-  // the wad sits in the shade of the folds round it.
-  if (under) shade *= 0.88;
-  shade *= 1.0 - 0.45 * vDeep;
-  // Paper has a faint sheen where a facet tips towards the light.
-  float sheen = pow(max(dot(n, normalize(uLight + v)), 0.0), 28.0) * 0.08 * k;
-  outColor = vec4(paper * clamp(shade, 0.3, 1.12) + sheen, 1.0);
+  // the wad sits in the soft shade of the folds round it.
+  if (under) shade *= 0.95;
+  shade *= 1.0 - 0.42 * vDeep;
+  outColor = vec4(paper * clamp(shade, 0.42, 1.12), 1.0);
 }`;
 
 type Layer = { cos: number; sin: number; cell: number; stretch: number; amp: number; cap: number };
@@ -544,16 +544,17 @@ export function mountPaperBall(): void {
 
   // A random lean for this load, so the ball never lands the same way twice,
   // and the direction the smoothing palm travels.
-  const lean = { x: 0.16 + rng() * 0.08, y: -0.2 + rng() * 0.1, z: -(0.5 + rng() * 0.5) };
+  const lean = { x: 0.16 + rng() * 0.08, y: -0.2 + rng() * 0.1, z: (rng() - 0.5) * 0.5 };
   const sweepAngle = rng() * Math.PI * 2;
   const sweepDir = [Math.cos(sweepAngle), Math.sin(sweepAngle)];
   // Where the palm's sweep meets a point of the sheet, as smoothedAt in VERT.
   const pressAt = (x: number, y: number) =>
     clamp01(0.5 + (0.5 * ((x / (width / 2)) * sweepDir[0] + (y / (height / 2)) * sweepDir[1])) / (Math.abs(sweepDir[0]) + Math.abs(sweepDir[1])));
 
-  // The hinges ring the middle of the sheet, unevenly. Those across the long
-  // side of the sheet open first, as two hands pulling it apart would, and
-  // they are folded last so their flaps lie on top of the others.
+  // The hinges ring the middle of the sheet, unevenly. They open almost
+  // together, so the wad blooms outward all round instead of unrolling as a
+  // strip; those across the long side lead a little, and they are folded
+  // last so their flaps lie on top of the others.
   const wide = width >= height;
   const turn0 = rng() * Math.PI * 2;
   const hinges: Hinge[] = Array.from({ length: HINGES }, (_, k) => {
@@ -566,7 +567,7 @@ export function mountPaperBall(): void {
       // The flaps folded last lie flattest, so they close the top of the wad.
       shut: Math.PI - (0.3 + (1 - across) * 0.5 + rng() * 0.3),
       ajar: 0.16 + rng() * 0.16,
-      at: STAGES.open[0] + (1 - across) * (STAGES.open[1] - STAGES.open[0]) * 0.8 + rng() * (STAGES.open[1] - STAGES.open[0]) * 0.2,
+      at: STAGES.open[0] + ((1 - across) * 0.5 + rng() * 0.5) * (STAGES.open[1] - STAGES.open[0]),
       press: pressAt(mx * reach, my * reach),
     };
   }).sort((a, b) => b.at - a.at);
