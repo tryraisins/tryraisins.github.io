@@ -60,6 +60,10 @@ const searchText = (skill: (typeof skills)[number]) =>
   </section>
 
   <section class="sk-section sk-starts" aria-labelledby="sk-starts-title">
+    <svg class="sk-divider" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M3 11 C 48 7, 92 14, 140 10 S 236 7, 284 11 S 362 14, 397 9" />
+        <path class="sk-divider-faint" d="M12 14 C 60 12, 112 17, 170 13 S 270 10, 322 15 S 378 14, 390 12" />
+      </svg>
     <h2 id="sk-starts-title" class="sk-h2">Start with a task</h2>
     <p class="sk-sub">Six common jobs and the skill I’d reach for first.</p>
     <ol class="sk-notes">
@@ -79,6 +83,10 @@ const searchText = (skill: (typeof skills)[number]) =>
   </section>
 
   <section id="browse" class="sk-section sk-browse" aria-labelledby="sk-browse-title" data-library data-revision={sourceRevision} data-page-size={pageSize}>
+    <svg class="sk-divider" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M9 12 C 62 15, 118 9, 176 12 S 262 16, 318 11 S 372 10, 388 14" />
+        <path class="sk-divider-faint" d="M12 14 C 60 12, 112 17, 170 13 S 270 10, 322 15 S 378 14, 390 12" />
+      </svg>
     <h2 id="sk-browse-title" class="sk-h2">Browse every skill</h2>
     <form class="sk-controls" role="search" action="/skills/" method="get" data-form>
       <div class="sk-field sk-search">
@@ -170,6 +178,10 @@ const searchText = (skill: (typeof skills)[number]) =>
   </section>
 
   <section id="install-all" class="sk-section sk-all" aria-labelledby="sk-all-title">
+    <svg class="sk-divider" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M3 11 C 48 7, 92 14, 140 10 S 236 7, 284 11 S 362 14, 397 9" />
+        <path class="sk-divider-faint" d="M12 14 C 60 12, 112 17, 170 13 S 270 10, 322 15 S 378 14, 390 12" />
+      </svg>
     <div class="sk-sheet sk-all-sheet">
       <span class="sk-tape" aria-hidden="true"></span>
       <p class="sk-all-meta"><span>Install everything at once</span><span>Needs Node.js 18 or newer</span></p>
@@ -502,7 +514,7 @@ const searchText = (skill: (typeof skills)[number]) =>
     .sk-tally, .sk-tally[data-ready] .sk-tally-marks path { transition: none; }
   }
 
-  .sk-starts { padding-top: 16px; padding-bottom: 72px; }
+  .sk-starts { position: relative; padding-top: 72px; padding-bottom: 72px; }
   .sk-sub { margin-top: 8px !important; color: rgba(23,23,25,.72); line-height: var(--sk-rule); }
   .sk-notes { margin: 36px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 28px; }
   .sk-notes li { min-width: 0; transform: rotate(var(--sk-tilt)); }
@@ -512,7 +524,7 @@ const searchText = (skill: (typeof skills)[number]) =>
   .sk-note-task { font: 700 28px/1.1 var(--sk-title-font); }
   .sk-note-skill { margin-top: auto; color: var(--sk-link); font-size: 14px; font-weight: 600; }
 
-  .sk-browse { padding-top: 48px; scroll-margin-top: 16px; }
+  .sk-browse { position: relative; padding-top: 72px; scroll-margin-top: 16px; }
   .sk-controls { margin: 28px 0 0; display: grid; gap: 24px; }
   .sk-field { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 8px; }
   .sk-field > label, .sk-field > legend { padding: 0; font-size: 14px; font-weight: 600; }
@@ -531,8 +543,8 @@ const searchText = (skill: (typeof skills)[number]) =>
   .sk-chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
   .sk-chip { min-height: 44px; padding: 0 12px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--sk-ink); background: var(--sk-paper); font-size: 14px; font-weight: 500; cursor: pointer; user-select: none; }
   .sk-chip .sk-count { color: rgba(23,23,25,.72); font-size: 12px; font-variant-numeric: tabular-nums; }
-  .sk-chip[aria-pressed='true'] { background: var(--sk-ink); color: var(--sk-paper); font-weight: 600; }
-  .sk-chip[aria-pressed='true'] .sk-count { color: rgba(251,250,245,.8); }
+  .sk-chip[aria-pressed='true'] { background: var(--sk-highlight); color: var(--sk-ink); font-weight: 700; }
+  .sk-chip[aria-pressed='true'] .sk-count { color: var(--sk-ink); }
 
   .sk-results-bar { margin-top: 28px; padding-top: 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; border-top: 2px solid var(--sk-ink); }
   .sk-results-bar p { font-size: 15px; font-weight: 600; line-height: var(--sk-rule); }
@@ -562,7 +574,7 @@ const searchText = (skill: (typeof skills)[number]) =>
   .sk-more .sk-btn { min-height: 48px; }
   .sk-more p { color: rgba(23,23,25,.72); font-size: 14px; }
 
-  .sk-all { padding-top: 96px; }
+  .sk-all { position: relative; padding-top: 96px; }
   .sk-all-sheet { padding: clamp(28px, 4vw, 52px); border-width: 3px; box-shadow: 8px 10px 0 var(--sk-red), 12px 15px 0 rgba(23,23,25,.14); transform: rotate(-.35deg); }
   .sk-tape { position: absolute; top: -8px; left: 50%; width: 118px; height: 13px; border: 2px solid var(--sk-ink); background: var(--sk-red); transform: translateX(-50%) rotate(-3deg); box-shadow: 3px 3px 0 var(--sk-ink); }
   .sk-all-meta { padding-bottom: 16px; margin-bottom: 20px !important; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; border-bottom: 2px solid var(--sk-ink); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }

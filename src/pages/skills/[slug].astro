@@ -307,6 +307,9 @@ const page = skill && (() => {
     .sk-install-col { position: static; max-width: 560px; padding-right: 6px; }
   }
   @media (max-width: 620px) {
+    /* The H1 already names the current page; keep the crumb for screen readers
+       but stop it wrapping onto a second line against the heading. */
+    .sk-crumbs li[aria-current] { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .sk-install { padding: 22px 18px; }
     .sk-copy { width: 100%; }
     .sk-related li { flex-direction: column; align-items: stretch; gap: 12px; }

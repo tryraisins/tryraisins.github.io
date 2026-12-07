@@ -78,6 +78,10 @@ const socialAlt = 'Agent skills by TryRaisins: Skills that teach your coding age
         <slot />
       </main>
       <footer class="sk-footer">
+        <svg class="sk-divider" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M5 10 C 52 13, 104 8, 158 11 S 250 14, 300 10 S 368 9, 395 12" />
+        <path class="sk-divider-faint" d="M14 13 C 70 11, 128 15, 186 12 S 274 10, 330 13 S 380 12, 392 11" />
+      </svg>
         <p>Several skills are adapted from other authors and keep their original licenses, which are credited on each skill’s page.</p>
         <nav aria-label="Footer">
           <a class="sk-link" href="/">Back to my work</a>
@@ -113,6 +117,9 @@ const socialAlt = 'Agent skills by TryRaisins: Skills that teach your coding age
     --sk-blue: #315fe9;
     --sk-link: #2346b5;
     --sk-yellow: #f0ce4e;
+    /* Links and the current item are marked with highlighter, as on the homepage. */
+    --sk-highlight: rgba(255,224,66,.72);
+    --sk-highlight-radius: 3px 8px 4px 7px;
     --sk-sheet: #f3d665;
     /* Headings, titles and labels are handwritten, as on the homepage; long
        instructions and prompts stay in print so they are easy to read and copy. */
@@ -158,13 +165,20 @@ const socialAlt = 'Agent skills by TryRaisins: Skills that teach your coding age
   .sk-home-short, .sk-short { display: none !important; }
   .sk-topbar nav { display: flex; align-items: center; gap: 8px; }
   .sk-topbar nav a { min-height: 48px; padding: 0 12px; display: inline-flex; align-items: center; border: 1px solid transparent; font: 600 23px/1 var(--sk-hand); white-space: nowrap; }
-  .sk-topbar nav a.sk-nav-current { border-color: var(--sk-ink); background: var(--sk-yellow); font-weight: 700; }
+  .sk-topbar nav a.sk-nav-current { background: var(--sk-highlight); border-radius: var(--sk-highlight-radius); font-weight: 700; }
+
+  /* Pencil section divider, the same two strokes as the homepage's. */
+  .sk-divider { width: min(380px, calc(100% - var(--sk-inset) - 24px)); height: 20px; position: absolute; top: 8px; left: var(--sk-inset); overflow: visible; pointer-events: none; }
+  .sk-divider path { fill: none; stroke: rgba(23,23,25,.5); stroke-width: 1.6; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .sk-divider .sk-divider-faint { stroke: rgba(23,23,25,.26); stroke-width: 1; }
 
   .sk-section { padding: 0 var(--sk-margin) 0 var(--sk-inset); }
-  .sk-kicker { color: var(--sk-red-pen); font: 600 28px/var(--sk-rule) var(--sk-hand); }
+  .sk-kicker { color: var(--sk-red-pen); font: 600 34px/var(--sk-rule) var(--sk-hand); }
   .sk-h1 { font: 700 clamp(3.5rem, 7.4vw, 6.75rem)/.92 var(--sk-hand); line-height: round(nearest, .92em, var(--sk-rule)); text-wrap: balance; }
   .sk-h2 { font: 700 clamp(2.75rem, 4.6vw, 4rem)/1 var(--sk-section-font); line-height: round(nearest, 1em, var(--sk-rule)); }
   .sk-h3 { font: 700 clamp(2.4rem, 3.4vw, 3rem)/1 var(--sk-section-font); line-height: round(nearest, 1em, var(--sk-rule)); }
+  /* Section headings on the paper leave one empty rule below them, so their descenders clear the block that follows. */
+  h2.sk-h3 { margin-bottom: var(--sk-rule); }
   .sk-lede { max-width: 46rem; color: rgba(23,23,25,.82); font-size: clamp(1.0625rem, 1.6vw, 1.3125rem); line-height: var(--sk-rule); }
 
   .sk-btn, .sk-btn-primary { min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--sk-ink); border-radius: 0; background: var(--sk-paper); color: var(--sk-ink); font: 600 14px/1.2 'DM Sans', sans-serif; text-align: center; cursor: pointer; user-select: none; }
@@ -187,12 +201,14 @@ const socialAlt = 'Agent skills by TryRaisins: Skills that teach your coding age
   .sk-status[data-tone='error'] { border-color: #943614; background: #fff1ea; }
   .sk-status[data-tone='error']::before { border-radius: 0; background: #943614; transform: rotate(45deg); }
 
-  .sk-footer { margin-top: 64px; padding: 40px var(--sk-margin) 56px var(--sk-inset); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+  .sk-footer { position: relative; margin-top: 64px; padding: 72px var(--sk-margin) 56px var(--sk-inset); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
   .sk-footer p { max-width: 38rem; color: rgba(23,23,25,.72); font-size: 13px; line-height: var(--sk-rule); }
   .sk-footer nav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: -8px; }
+  /* Footer links are written on the paper in ink, as on the homepage. */
+  .sk-footer .sk-link { color: var(--sk-ink) !important; font: 700 22px/1 var(--sk-hand); }
 
   @media (hover: hover) and (pointer: fine) {
-    .sk-topbar nav a:not(.sk-nav-current):hover, .sk-link:hover, .sk-home:hover { background: rgba(240,206,78,.62); }
+    .sk-topbar nav a:not(.sk-nav-current):hover, .sk-link:hover, .sk-home:hover { background: var(--sk-highlight); border-radius: var(--sk-highlight-radius); }
     .sk-btn:hover:not([aria-pressed='true']):not([aria-expanded='true']) { background: rgba(240,206,78,.62); }
     .sk-btn-primary:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--sk-ink); }
   }

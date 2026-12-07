@@ -40,12 +40,14 @@ const baselineOf = (text: Text) => {
 };
 
 // The first written text in a block, preferring its own text over a nested
-// badge (a circled number has its own box and baseline).
+// badge (a circled number has its own box and baseline). Text inside a hidden
+// element (a long label swapped out at narrow widths) has no box to measure,
+// so it is skipped.
 const firstText = (element: HTMLElement): Text | null => {
   const own = [...element.childNodes].find((node): node is Text => node.nodeType === Node.TEXT_NODE && !!node.textContent?.trim());
   if (own) return own;
   const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
-    acceptNode: (node) => (node.textContent?.trim() && !node.parentElement?.closest('[aria-hidden="true"]') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP),
+    acceptNode: (node) => (node.textContent?.trim() && !node.parentElement?.closest('[aria-hidden="true"]') && node.parentElement?.getClientRects().length ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP),
   });
   return walker.nextNode() as Text | null;
 };
