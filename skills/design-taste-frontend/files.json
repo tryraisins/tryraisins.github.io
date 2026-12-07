@@ -1,32 +1,32 @@
 {
   "name": "yeknal-design-taste-frontend",
-  "sourceRevision": "51d80d1f4a9dbba5c468fc1f8b758d7568c1312c",
-  "source": "https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-design-taste-frontend",
+  "sourceRevision": "ee9962d8d25769041ac67d184eb3c3350f5b36f0",
+  "source": "https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-design-taste-frontend",
   "fileCount": 4,
   "files": [
     {
       "path": "LICENSE.txt",
       "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
       "size": 1065,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-design-taste-frontend/LICENSE.txt"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-design-taste-frontend/LICENSE.txt"
     },
     {
       "path": "references/dials-and-arsenal.md",
       "sha256": "528dfaba52d98475b1e19a831c8fc543fee854b55214c1a78fdaa53374d9eaa0",
       "size": 7252,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-design-taste-frontend/references/dials-and-arsenal.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-design-taste-frontend/references/dials-and-arsenal.md"
     },
     {
       "path": "references/patterns-redesign-and-sources.md",
       "sha256": "f3e205d926dd0919c5514e326567f47505a9ce0da9826427b86b2d0a5a66ba97",
       "size": 6509,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-design-taste-frontend/references/patterns-redesign-and-sources.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-design-taste-frontend/references/patterns-redesign-and-sources.md"
     },
     {
       "path": "SKILL.md",
       "sha256": "8fec5fe0784c07986c8a47bef9e237f61397c22928419ebe95af1226bcf0ace7",
       "size": 7719,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-design-taste-frontend/SKILL.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-design-taste-frontend/SKILL.md"
     }
   ]
 }

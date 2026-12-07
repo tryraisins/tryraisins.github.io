@@ -3,7 +3,7 @@
 > Designs and builds mobile screens and flows that feel native, especially in Expo or React Native, covering navigation, controls, states, accessibility and performance.
 
 Canonical: https://tryraisins.dev/skills/mobile-app-design/
-Source revision: 51d80d1
+Source revision: ee9962d
 
 Design and implement native-feeling mobile screens and flows, especially Expo or React Native. Use for navigation, controls, states, accessibility, and performance.
 
@@ -25,13 +25,13 @@ Outcome: It plans the screens and navigation, builds them with native-feeling co
 Install the Agent Skill "yeknal-mobile-app-design" for all my projects.
 
 Source, pinned to a published revision (4 files):
-https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-mobile-app-design
+https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-mobile-app-design
 File list with SHA-256 hashes: https://tryraisins.dev/skills/mobile-app-design/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-mobile-app-design/
-   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
+   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
 2. Copy skills/yeknal-mobile-app-design into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-mobile-app-design or ~/.claude/skills/yeknal-mobile-app-design, so it is available in every project.
 3. If a yeknal-mobile-app-design folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 4 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -51,4 +51,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/mobile-app-design/f
 
 ## Source
 
-- [yeknal-mobile-app-design on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-mobile-app-design)
+- [yeknal-mobile-app-design on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-mobile-app-design)

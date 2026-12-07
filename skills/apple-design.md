@@ -3,7 +3,7 @@
 > Brings Apple’s approach to fluid, physical motion and interface design to the web, from springs and interruptible gestures to materials, depth and typography.
 
 Canonical: https://tryraisins.dev/skills/apple-design/
-Source revision: 51d80d1
+Source revision: ee9962d
 
 Apple-style fluid UI for the web: press response, 1:1 tracking, interruptible springs, velocity handoff, momentum projection, rubber-banding, translucent materials, and optical type. Use for gesture-driven or spring-based interfaces.
 
@@ -25,13 +25,13 @@ Outcome: It checks how the gesture tracks the finger, tunes the spring and veloc
 Install the Agent Skill "yeknal-apple-design" for all my projects.
 
 Source, pinned to a published revision (3 files):
-https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-apple-design
+https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-apple-design
 File list with SHA-256 hashes: https://tryraisins.dev/skills/apple-design/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-apple-design/
-   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
+   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
 2. Copy skills/yeknal-apple-design into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-apple-design or ~/.claude/skills/yeknal-apple-design, so it is available in every project.
 3. If a yeknal-apple-design folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 3 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -49,4 +49,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/apple-design/files.
 
 ## Source
 
-- [yeknal-apple-design on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-apple-design)
+- [yeknal-apple-design on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-apple-design)

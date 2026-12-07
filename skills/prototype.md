@@ -3,7 +3,7 @@
 > Builds several genuinely different versions of a UI piece behind a visual picker, so you can flip between them live and keep the one that feels right.
 
 Canonical: https://tryraisins.dev/skills/prototype/
-Source revision: 51d80d1
+Source revision: ee9962d
 
 Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs when explicitly invoked; it does not trigger on its own.
 
@@ -29,13 +29,13 @@ Outcome: It builds three distinct versions with a picker to switch between them,
 Install the Agent Skill "yeknal-prototype" for all my projects.
 
 Source, pinned to a published revision (2 files):
-https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-prototype
+https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-prototype
 File list with SHA-256 hashes: https://tryraisins.dev/skills/prototype/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-prototype/
-   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
+   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
 2. Copy skills/yeknal-prototype into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-prototype or ~/.claude/skills/yeknal-prototype, so it is available in every project.
 3. If a yeknal-prototype folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 2 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -52,4 +52,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/prototype/files.jso
 
 ## Source
 
-- [yeknal-prototype on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-prototype)
+- [yeknal-prototype on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-prototype)

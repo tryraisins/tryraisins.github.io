@@ -3,7 +3,7 @@
 > Generates polished brand-guideline boards, logo systems and identity presentations as images, with deliberate composition and sparse typography.
 
 Canonical: https://tryraisins.dev/skills/brandkit/
-Source revision: 51d80d1
+Source revision: ee9962d
 
 Generate premium brand-kit boards: logo systems, identity decks, and visual-world presentations in a restrained, art-directed style. Use when the user wants a brand kit as an image.
 
@@ -29,13 +29,13 @@ Needs an image-generation tool available to your agent.
 Install the Agent Skill "yeknal-brandkit" for all my projects.
 
 Source, pinned to a published revision (3 files):
-https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-brandkit
+https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-brandkit
 File list with SHA-256 hashes: https://tryraisins.dev/skills/brandkit/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-brandkit/
-   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
+   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
 2. Copy skills/yeknal-brandkit into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-brandkit or ~/.claude/skills/yeknal-brandkit, so it is available in every project.
 3. If a yeknal-brandkit folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 3 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -53,4 +53,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/brandkit/files.json
 
 ## Source
 
-- [yeknal-brandkit on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-brandkit)
+- [yeknal-brandkit on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-brandkit)

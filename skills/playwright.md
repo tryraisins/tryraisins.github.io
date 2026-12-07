@@ -3,7 +3,7 @@
 > Lets your agent open a real browser from the terminal to click through a flow, fill forms, take screenshots and read what’s on the page, so it can show you a change working.
 
 Canonical: https://tryraisins.dev/skills/playwright/
-Source revision: 51d80d1
+Source revision: ee9962d
 
 Automate a real browser from the terminal for navigation, forms, snapshots, screenshots, extraction, or UI-flow debugging.
 
@@ -33,13 +33,13 @@ Needs Node.js with npx, which the bundled wrapper uses to run playwright-cli.
 Install the Agent Skill "yeknal-playwright" for all my projects.
 
 Source, pinned to a published revision (9 files):
-https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-playwright
+https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-playwright
 File list with SHA-256 hashes: https://tryraisins.dev/skills/playwright/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-playwright/
-   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
+   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
 2. Copy skills/yeknal-playwright into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-playwright or ~/.claude/skills/yeknal-playwright, so it is available in every project.
 3. If a yeknal-playwright folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 9 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -65,4 +65,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/playwright/files.js
 
 ## Source
 
-- [yeknal-playwright on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-playwright)
+- [yeknal-playwright on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-playwright)

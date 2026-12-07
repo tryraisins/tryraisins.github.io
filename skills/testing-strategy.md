@@ -3,7 +3,7 @@
 > Keeps verification end to end: proves behavior through the real entry point, bans new unit tests, and asks before any isolated check.
 
 Canonical: https://tryraisins.dev/skills/testing-strategy/
-Source revision: 51d80d1
+Source revision: ee9962d
 
 Use before writing or running tests to enforce end-to-end-only verification. Do not write unit tests; prove behavior through the real entry point, keep a repeatable artifact, and report what stayed unverified.
 
@@ -25,13 +25,13 @@ Outcome: It maps the flow's real end-to-end path and failure states, then propos
 Install the Agent Skill "yeknal-testing-strategy" for all my projects.
 
 Source, pinned to a published revision (1 file):
-https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-testing-strategy
+https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-testing-strategy
 File list with SHA-256 hashes: https://tryraisins.dev/skills/testing-strategy/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-testing-strategy/
-   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
+   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
 2. Copy skills/yeknal-testing-strategy into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-testing-strategy or ~/.claude/skills/yeknal-testing-strategy, so it is available in every project.
 3. If a yeknal-testing-strategy folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that the file matches its listed hash, then delete the temporary yeknal-skill-src checkout.
@@ -48,4 +48,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/testing-strategy/fi
 
 ## Source
 
-- [yeknal-testing-strategy on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-testing-strategy)
+- [yeknal-testing-strategy on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-testing-strategy)
