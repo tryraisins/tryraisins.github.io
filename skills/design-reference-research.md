@@ -3,7 +3,7 @@
 > Researches comparable products and collects references into an evidence ledger and brief, so design decisions come from what works rather than what’s fashionable.
 
 Canonical: https://tryraisins.dev/skills/design-reference-research/
-Source revision: 474103e
+Source revision: 3d35310
 
 Research interface references into an evidence ledger and implementation brief, and, when asked to build, match a chosen reference through a scored review loop. Use before design or redesign when references or benchmark evidence should drive direction.
 
@@ -26,13 +26,13 @@ Outcome: It studies each flow, records what it saw and what it couldn’t verify
 Install the Agent Skill "yeknal-design-reference-research" for all my projects.
 
 Source, pinned to a published revision (6 files):
-https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-design-reference-research
+https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-design-reference-research
 File list with SHA-256 hashes: https://tryraisins.dev/skills/design-reference-research/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-design-reference-research/
-   git -C yeknal-skill-src checkout 474103e81316d71faca87f308f199298848eaf08
+   git -C yeknal-skill-src checkout 3d353109f10cf4b423259c42be038f6db994b906
 2. Copy skills/yeknal-design-reference-research into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-design-reference-research or ~/.claude/skills/yeknal-design-reference-research, so it is available in every project.
 3. If a yeknal-design-reference-research folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 6 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -54,4 +54,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/design-reference-re
 
 ## Source
 
-- [yeknal-design-reference-research on GitHub](https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-design-reference-research)
+- [yeknal-design-reference-research on GitHub](https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-design-reference-research)

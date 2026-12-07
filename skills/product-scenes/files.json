@@ -1,26 +1,26 @@
 {
   "name": "yeknal-product-scenes",
-  "sourceRevision": "474103e81316d71faca87f308f199298848eaf08",
-  "source": "https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-product-scenes",
+  "sourceRevision": "3d353109f10cf4b423259c42be038f6db994b906",
+  "source": "https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-product-scenes",
   "fileCount": 3,
   "files": [
     {
       "path": "references/scene-composition.md",
       "sha256": "38d53a63cc87c279066e08d5be1b3783bbaee8121db81403fb9486a57afa3e96",
       "size": 7196,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-product-scenes/references/scene-composition.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-product-scenes/references/scene-composition.md"
     },
     {
       "path": "references/scene-motion-and-capture.md",
       "sha256": "d39113aaa92ccf38a45af51a4ec62934497e95fb6a53ae8832496ddfb4d6951b",
       "size": 6650,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-product-scenes/references/scene-motion-and-capture.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-product-scenes/references/scene-motion-and-capture.md"
     },
     {
       "path": "SKILL.md",
       "sha256": "1e0a90471fed9b52a96d7ce1e7c9d3f6639ddd80a6b8b351e6ce69c45944dd5d",
       "size": 10418,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-product-scenes/SKILL.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-product-scenes/SKILL.md"
     }
   ]
 }

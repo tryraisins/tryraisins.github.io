@@ -1,17 +1,18 @@
 # App performance
 
-> Measures startup, screen navigation, content loading and scrolling on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
+> Measures startup, screen navigation, content loading, scrolling and layout shift on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
 
 Canonical: https://tryraisins.dev/skills/performance/
-Source revision: 474103e
+Source revision: 3d35310
 
-Make an app faster by measuring startup, navigation, content load, and scroll, fixing the real bottleneck, and proving each win with before and after numbers. Use when an app feels slow to start, to change screens, to fill in, or to scroll.
+Make an app faster and steadier by measuring startup, navigation, content load, scroll, and layout shift, fixing the real bottleneck, and proving each win with before and after numbers. Use when an app feels slow to start, to change screens, to fill in, or to scroll, or when content jumps as it loads.
 
 ## When to use
 
 - The app feels slow to start or slow to open a screen.
 - Content takes too long to appear, especially older or deeper pages.
 - Scrolling stutters or degrades during a long session.
+- Content jumps as it loads, or a button moves just before it is tapped.
 - Every optimization needs a measured before and after.
 
 ## When not to use
@@ -29,29 +30,31 @@ Outcome: It records a cold production baseline on a throttled device, traces the
 ```text
 Install the Agent Skill "yeknal-performance" for all my projects.
 
-Source, pinned to a published revision (8 files):
-https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-performance
+Source, pinned to a published revision (10 files):
+https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-performance
 File list with SHA-256 hashes: https://tryraisins.dev/skills/performance/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-performance/
-   git -C yeknal-skill-src checkout 474103e81316d71faca87f308f199298848eaf08
+   git -C yeknal-skill-src checkout 3d353109f10cf4b423259c42be038f6db994b906
 2. Copy skills/yeknal-performance into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-performance or ~/.claude/skills/yeknal-performance, so it is available in every project.
 3. If a yeknal-performance folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
-4. Check that all 8 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
+4. Check that all 10 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
 ```
 
 ## Files
 
 - `references/fix-catalog.md` (8281 bytes)
+- `references/layout-shift.LICENSE.txt` (1260 bytes)
+- `references/layout-shift.md` (10090 bytes)
 - `references/measuring.md` (5991 bytes)
 - `references/report-template.md` (2776 bytes)
 - `references/screens-and-content.md` (5492 bytes)
 - `references/scrolling.md` (4354 bytes)
 - `references/startup.md` (4797 bytes)
 - `scripts/bench-web.mjs` (16825 bytes)
-- `SKILL.md` (7495 bytes)
+- `SKILL.md` (8052 bytes)
 
 ## Related
 
@@ -62,4 +65,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/performance/files.j
 
 ## Source
 
-- [yeknal-performance on GitHub](https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-performance)
+- [yeknal-performance on GitHub](https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-performance)

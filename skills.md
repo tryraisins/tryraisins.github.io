@@ -1,9 +1,9 @@
 # Agent skills
 
-> 59 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
+> 60 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
 
 Canonical: https://tryraisins.dev/skills/
-Source revision: 474103e
+Source revision: 3d35310
 
 ## How to install
 
@@ -12,7 +12,7 @@ Each skill page carries an install prompt pinned to a published revision, with a
 ## Plan and build
 
 - [Implement](https://tryraisins.dev/skills/implement.md): Takes a scoped feature or fix from plan to working code while keeping the rest of the repository behaving as it did.
-- [App performance](https://tryraisins.dev/skills/performance.md): Measures startup, screen navigation, content loading and scrolling on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
+- [App performance](https://tryraisins.dev/skills/performance.md): Measures startup, screen navigation, content loading, scrolling and layout shift on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
 - [Code graph](https://tryraisins.dev/skills/code-graph.md): Builds a local, model-free index of a repository and answers with a small ranked slice, so an unfamiliar codebase can be entered in one call instead of many searches.
 - [Design system](https://tryraisins.dev/skills/design-system.md): Builds, audits, documents or migrates a product's design system: token layers, mapping hardcoded values onto tokens, component specs, drift detection and an ordered adoption plan.
 - [Domain modeling](https://tryraisins.dev/skills/domain-modeling.md): Clarifies a project’s domain terms and boundaries and records the decisions in a glossary or architecture decision record.
@@ -21,7 +21,7 @@ Each skill page carries an install prompt pinned to a published revision, with a
 - [Legacy sweep](https://tryraisins.dev/skills/legacy-sweep.md): Audits a whole repository or subsystem for unused legacy code and bloated or worthless tests, proves each candidate is obsolete before deleting it, fixes real defects instead of removing the failing test, and keeps the coverage that still protects behaviour.
 - [Mobile app design](https://tryraisins.dev/skills/mobile-app-design.md): Designs and builds mobile screens and flows that feel native, especially in Expo or React Native, covering navigation, controls, states, accessibility and performance.
 - [Orchestration specialists](https://tryraisins.dev/skills/orchestration-specialists.md): Organises work across several agents and tools, covering task distribution, context management, evidence synthesis, prompt engineering and MCP design.
-- [Pick a UI library](https://tryraisins.dev/skills/pick-ui-library.md): Recommends the right library or inspectable source registry for a frontend need from a curated list, from accessible primitives to charts, toasts and drag and drop.
+- [Pick a UI library](https://tryraisins.dev/skills/pick-ui-library.md): Recommends the right library or inspectable source registry for a frontend need from a curated list, from accessible primitives to forms, tables, rich text, charts, toasts, drag and drop and programmatic video.
 - [Raise the bar on a brief](https://tryraisins.dev/skills/ambition.md): Raises a task or prompt to expert standard before work starts, by finding the real bottleneck and naming the raw material, the method and the outside check that decides whether the result is right.
 - [Research and analysis](https://tryraisins.dev/skills/research-analysis.md): Researches and compares sources, checks them against each other and writes evidence-backed reports for market, competitive, trend or data questions.
 - [Verification harness](https://tryraisins.dev/skills/verification-harness.md): Generates a project-local skill that launches the real app, drives a feature the way a user would, and captures proof, with a feature map for the next agent to follow.
@@ -37,13 +37,14 @@ Each skill page carries an install prompt pinned to a published revision, with a
 - [Design reference research](https://tryraisins.dev/skills/design-reference-research.md): Researches comparable products and collects references into an evidence ledger and brief, so design decisions come from what works rather than what’s fashionable.
 - [Design system](https://tryraisins.dev/skills/design-system.md): Builds, audits, documents or migrates a product's design system: token layers, mapping hardcoded values onto tokens, component specs, drift detection and an ordered adoption plan.
 - [Design taste for the web](https://tryraisins.dev/skills/design-taste-frontend.md): Designs and builds expressive landing pages, portfolios and marketing sites from real product evidence instead of reusable AI layouts.
+- [Free assets](https://tryraisins.dev/skills/free-assets.md): Finds free-to-use images, archival media, 3D models, textures and HDRIs from sources that need no account, checks the license on each item's own page, and records every file in a ledger that drives the credits the product owes.
 - [Frontend developer](https://tryraisins.dev/skills/frontend-developer.md): Implements or repairs accessible web interfaces in React, Vue or Angular, covering components, state, styling and browser behaviour.
 - [High-end visual design](https://tryraisins.dev/skills/high-end-visual-design.md): Creates art-directed, showcase-level web interfaces with a product-specific visual idea, expressive type, deliberate composition and considered motion.
 - [Human-AI interface design](https://tryraisins.dev/skills/human-ai-interface-design.md): Designs AI features people can trust, covering suggestions, generation, copilots and agents, along with sources, uncertainty, approvals and recovery.
 - [Industrial brutalist UI](https://tryraisins.dev/skills/industrial-brutalist-ui.md): Designs raw, mechanical interfaces that mix Swiss print typography with terminal aesthetics: rigid grids, extreme type contrast and utilitarian colour.
 - [Minimalist UI](https://tryraisins.dev/skills/minimalist-ui.md): Designs clean editorial interfaces with warm monochrome palettes, strong typographic contrast, flat grids and restrained depth.
 - [Mobile app design](https://tryraisins.dev/skills/mobile-app-design.md): Designs and builds mobile screens and flows that feel native, especially in Expo or React Native, covering navigation, controls, states, accessibility and performance.
-- [Pick a UI library](https://tryraisins.dev/skills/pick-ui-library.md): Recommends the right library or inspectable source registry for a frontend need from a curated list, from accessible primitives to charts, toasts and drag and drop.
+- [Pick a UI library](https://tryraisins.dev/skills/pick-ui-library.md): Recommends the right library or inspectable source registry for a frontend need from a curated list, from accessible primitives to forms, tables, rich text, charts, toasts, drag and drop and programmatic video.
 - [Product scenes](https://tryraisins.dev/skills/product-scenes.md): Builds authored faux product UI for marketing and social surfaces, such as hero stills, feature cards, cursor demos and bento grids, derived from the real product and labelled so a picture is never mistaken for a live screenshot.
 - [Prototype variants](https://tryraisins.dev/skills/prototype.md): Builds several genuinely different versions of a UI piece behind a visual picker, so you can flip between them live and keep the one that feels right.
 - [Slop scan](https://tryraisins.dev/skills/slopscan.md): Scans a codebase locally for AI-slop indicators such as stock marketing copy, placeholder text, gradient headline text, decorative emoji, stock icon sets and kit default colors, checks the site floor a web project needs before its pages mean anything, and writes a report that explains each finding, the class it falls into, and how to fix it.
@@ -67,7 +68,7 @@ Each skill page carries an install prompt pinned to a published revision, with a
 - [Browser automation](https://tryraisins.dev/skills/playwright.md): Lets your agent open a real browser from the terminal to click through a flow, fill forms, take screenshots and read what’s on the page, so it can show you a change working.
 - [Testing strategy](https://tryraisins.dev/skills/testing-strategy.md): Keeps verification end to end: proves behavior through the real entry point, bans new unit tests, and asks before any isolated check.
 - [Address PR comments](https://tryraisins.dev/skills/gh-address-comments.md): Works through the review and issue comments on the open GitHub pull request for your current branch, using the GitHub CLI.
-- [App performance](https://tryraisins.dev/skills/performance.md): Measures startup, screen navigation, content loading and scrolling on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
+- [App performance](https://tryraisins.dev/skills/performance.md): Measures startup, screen navigation, content loading, scrolling and layout shift on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
 - [Break UI](https://tryraisins.dev/skills/break-ui.md): Stress-tests a screen with realistic worst-case data, such as long names, missing fields, huge counts and non-Latin text, and reports every break with its fix.
 - [Content and SEO](https://tryraisins.dev/skills/content-seo.md): Guides useful content and search visibility together, from keyword patterns and page briefs to metadata, structured data, sitemaps, local search, earned links and AI citations.
 - [Find animation opportunities](https://tryraisins.dev/skills/find-animation-opportunities.md): Looks through a codebase or interface for places that should animate and rejects those that shouldn’t, proposing motion with exact values but changing nothing.
