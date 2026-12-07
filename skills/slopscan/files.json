@@ -1,14 +1,14 @@
 {
   "name": "yeknal-slopscan",
-  "sourceRevision": "317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d",
-  "source": "https://github.com/tryraisins/MD_Files/tree/317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d/skills/yeknal-slopscan",
+  "sourceRevision": "474103e81316d71faca87f308f199298848eaf08",
+  "source": "https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-slopscan",
   "fileCount": 1,
   "files": [
     {
       "path": "SKILL.md",
-      "sha256": "b51be6ffde0c20683ad62996b599f4adf7402a589ec0190888f625df5b50c7dc",
-      "size": 6974,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d/skills/yeknal-slopscan/SKILL.md"
+      "sha256": "31a9ecfdb66d078c0fd2a208ecb887f528e7ac5f049690aab7ad50309cca82db",
+      "size": 7505,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-slopscan/SKILL.md"
     }
   ]
 }

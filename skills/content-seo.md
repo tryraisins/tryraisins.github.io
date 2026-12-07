@@ -3,7 +3,7 @@
 > Guides useful content and search visibility together, from keyword patterns and page briefs to metadata, structured data, sitemaps, local search, earned links and AI citations.
 
 Canonical: https://tryraisins.dev/skills/content-seo/
-Source revision: 317a7b0
+Source revision: 474103e
 
 Evidence-led search visibility: target queries, update-or-create decisions, metadata, structured data, crawlability, sitemaps, canonicalization, local search, earned links, AI answers (AEO/GEO), and measured citations. Use for SEO, AEO or GEO strategy.
 
@@ -28,13 +28,13 @@ Outcome: It reads the live results, checks existing query and page data, and ret
 Install the Agent Skill "yeknal-content-seo" for all my projects.
 
 Source, pinned to a published revision (9 files):
-https://github.com/tryraisins/MD_Files/tree/317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d/skills/yeknal-content-seo
+https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-content-seo
 File list with SHA-256 hashes: https://tryraisins.dev/skills/content-seo/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-content-seo/
-   git -C yeknal-skill-src checkout 317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d
+   git -C yeknal-skill-src checkout 474103e81316d71faca87f308f199298848eaf08
 2. Copy skills/yeknal-content-seo into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-content-seo or ~/.claude/skills/yeknal-content-seo, so it is available in every project.
 3. If a yeknal-content-seo folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 9 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -49,7 +49,7 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/content-seo/files.j
 - `references/local-search.md` (6221 bytes)
 - `references/page-decisions-and-briefs.md` (8088 bytes)
 - `references/publishing-and-change-control.md` (4799 bytes)
-- `references/technical-audit.md` (6656 bytes)
+- `references/technical-audit.md` (8898 bytes)
 - `SKILL.md` (13488 bytes)
 
 ## Related
@@ -59,4 +59,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/content-seo/files.j
 
 ## Source
 
-- [yeknal-content-seo on GitHub](https://github.com/tryraisins/MD_Files/tree/317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d/skills/yeknal-content-seo)
+- [yeknal-content-seo on GitHub](https://github.com/tryraisins/MD_Files/tree/474103e81316d71faca87f308f199298848eaf08/skills/yeknal-content-seo)

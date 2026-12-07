@@ -4,7 +4,7 @@
 
 The library has 59 agent skills, and every one has a page and a markdown version at the same path with a `.md` suffix so an agent does not have to parse HTML.
 
-Source revision: 317a7b0. Repository: https://github.com/tryraisins/MD_Files. Contact: tryraisins@gmail.com.
+Source revision: 474103e. Repository: https://github.com/tryraisins/MD_Files. Contact: tryraisins@gmail.com.
 
 ## Pages
 
@@ -69,7 +69,7 @@ Source revision: 317a7b0. Repository: https://github.com/tryraisins/MD_Files. Co
 - [Security best practices](https://tryraisins.dev/skills/security-best-practices.md): Reviews Python, JavaScript, TypeScript or Go code for security issues and writes secure-by-default code when you ask for it.
 - [Security ownership map](https://tryraisins.dev/skills/security-ownership-map.md): Maps who owns sensitive code from Git history and highlights bus-factor risk and code nobody looks after.
 - [Sentry errors](https://tryraisins.dev/skills/sentry.md): Inspects Sentry issues and events, summarises recent production errors and pulls basic health data, using read-only queries.
-- [Slop scan](https://tryraisins.dev/skills/slopscan.md): Scans a codebase locally for AI-slop indicators such as stock marketing copy, placeholder text, gradient headline text, decorative emoji, stock icon sets and kit default colors, and writes a report that explains each finding, the class it falls into, and how to fix it.
+- [Slop scan](https://tryraisins.dev/skills/slopscan.md): Scans a codebase locally for AI-slop indicators such as stock marketing copy, placeholder text, gradient headline text, decorative emoji, stock icon sets and kit default colors, checks the site floor a web project needs before its pages mean anything, and writes a report that explains each finding, the class it falls into, and how to fix it.
 - [Threat model](https://tryraisins.dev/skills/security-threat-model.md): Builds a threat model grounded in the actual repository, covering assets, trust boundaries, abuse paths and mitigations.
 - [UI and UX design](https://tryraisins.dev/skills/ui-ux-designer.md): Designs user-centred interface systems that balance intuitive flows with a distinctive visual direction, from information architecture to interaction patterns.
 - [UI quality baseline](https://tryraisins.dev/skills/ui-quality-baseline.md): Applies a shared set of visual, responsive, accessibility, state, motion and copy checks whenever an agent creates or changes visible UI, including where the visual richness belongs.
