@@ -3,7 +3,7 @@
 > Works back from a reproducible error, failing build or slowdown to its cause before it suggests a fix.
 
 Canonical: https://tryraisins.dev/skills/troubleshoot/
-Source revision: 3d35310
+Source revision: 51d80d1
 
 Diagnose code, build, performance, deployment, or system failures from reproducible evidence when the user reports an error or regression.
 
@@ -25,13 +25,13 @@ Outcome: It reproduces the crash, traces it to the cause, fixes it and confirms 
 Install the Agent Skill "yeknal-troubleshoot" for all my projects.
 
 Source, pinned to a published revision (1 file):
-https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-troubleshoot
+https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-troubleshoot
 File list with SHA-256 hashes: https://tryraisins.dev/skills/troubleshoot/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-troubleshoot/
-   git -C yeknal-skill-src checkout 3d353109f10cf4b423259c42be038f6db994b906
+   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
 2. Copy skills/yeknal-troubleshoot into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-troubleshoot or ~/.claude/skills/yeknal-troubleshoot, so it is available in every project.
 3. If a yeknal-troubleshoot folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that the file matches its listed hash, then delete the temporary yeknal-skill-src checkout.
@@ -48,4 +48,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/troubleshoot/files.
 
 ## Source
 
-- [yeknal-troubleshoot on GitHub](https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-troubleshoot)
+- [yeknal-troubleshoot on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-troubleshoot)

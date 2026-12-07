@@ -3,7 +3,7 @@
 > Runs a multi-phase security audit of a repository, directory or diff with a coverage ledger, adversarial verification and schema-validated findings.
 
 Canonical: https://tryraisins.dev/skills/security-audit/
-Source revision: 3d35310
+Source revision: 51d80d1
 
 Run a multi-phase security audit of a repository, directory, or diff: coverage ledger, adversarial verification, schema-validated findings. Use for explicit audits, pen tests, and requests to prove which vulnerabilities are real, not quality reviews.
 
@@ -33,13 +33,13 @@ Needs Node.js for the two zero-dependency validators. Source-only by default; ex
 Install the Agent Skill "yeknal-security-audit" for all my projects.
 
 Source, pinned to a published revision (19 files):
-https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-security-audit
+https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-security-audit
 File list with SHA-256 hashes: https://tryraisins.dev/skills/security-audit/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-security-audit/
-   git -C yeknal-skill-src checkout 3d353109f10cf4b423259c42be038f6db994b906
+   git -C yeknal-skill-src checkout 51d80d1f4a9dbba5c468fc1f8b758d7568c1312c
 2. Copy skills/yeknal-security-audit into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-security-audit or ~/.claude/skills/yeknal-security-audit, so it is available in every project.
 3. If a yeknal-security-audit folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 19 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -76,4 +76,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/security-audit/file
 
 ## Source
 
-- [yeknal-security-audit on GitHub](https://github.com/tryraisins/MD_Files/tree/3d353109f10cf4b423259c42be038f6db994b906/skills/yeknal-security-audit)
+- [yeknal-security-audit on GitHub](https://github.com/tryraisins/MD_Files/tree/51d80d1f4a9dbba5c468fc1f8b758d7568c1312c/skills/yeknal-security-audit)
