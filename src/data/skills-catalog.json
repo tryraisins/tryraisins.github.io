@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "repository": "tryraisins/MD_Files",
-  "sourceRevision": "317a7b0d085a9a6c1e4c404d4bfbd1946a966c2d",
-  "catalogCommit": "6264a4626f6e2dd222d196fb7dd33e125999af97",
-  "cliVersion": "2.12.2",
+  "sourceRevision": "474103e81316d71faca87f308f199298848eaf08",
+  "catalogCommit": "3b53fbbd88c20d258de001bfa8ae7cc6c6c5fc53",
+  "cliVersion": "2.13.0",
   "counts": {
     "skills": 59,
     "internal": 6
@@ -129,14 +129,14 @@
         "review",
         "testing-strategy"
       ],
-      "version": "6eb50e8e61e8974a5c385a972f68d113542baa32de679c6abd382aca7a0bc21d",
+      "version": "4d0c758c9e608020641b1183bf0685fa5ad1b617e07ca60d5b6986b9456846fe",
       "fileCount": 1,
-      "totalBytes": 4592,
+      "totalBytes": 5256,
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "1594343218910a6fda1d056d9067220804e82eba68b4d3a0d7ab4e80091cc791",
-          "size": 4592
+          "sha256": "e6a749233330ad029e9d6e577de6612adf03be85273d955d66ef7c7690494bb6",
+          "size": 5256
         }
       ]
     },
@@ -655,14 +655,14 @@
         "markdown-management",
         "finalize"
       ],
-      "version": "65965eb2ec3b2a788bb7795dcfe10f5bdd4fa0238f499291864ea9d217d05898",
+      "version": "a4abfb738adad10d5099fb9c9bf9a3a58b0b768a42a5e496861288b402e43076",
       "fileCount": 1,
-      "totalBytes": 1325,
+      "totalBytes": 2591,
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "cb16a31ad731b179e43ba773182373f4c2fb6de741df20965baa8b1dd8193411",
-          "size": 1325
+          "sha256": "d2c4c69fbc6132f486b22ba68d54dd500a700cde66f15ef029ea69c8c6139133",
+          "size": 2591
         }
       ]
     },
@@ -1337,9 +1337,9 @@
         "markdown-management",
         "frontend-developer"
       ],
-      "version": "f0b0e99ba98bdea450d34a48e6293c6acae7121aeb1582895e8827a632205aa3",
+      "version": "535d6301e9a23da64df73d6c8f58a3188c7ecab095bbae0745f0d159d45f1644",
       "fileCount": 9,
-      "totalBytes": 70176,
+      "totalBytes": 72418,
       "files": [
         {
           "path": "references/authority-and-links.md",
@@ -1378,8 +1378,8 @@
         },
         {
           "path": "references/technical-audit.md",
-          "sha256": "f82e4a734401bc733984962a08f3a815eaf453b4832f6b619102b2300cc1c00e",
-          "size": 6656
+          "sha256": "d8449bf6bcb1ef6145f38d2724ca6d9a9f694dfea0e3fa1ad49ca80420707321",
+          "size": 8898
         },
         {
           "path": "SKILL.md",
@@ -1481,7 +1481,7 @@
       "slug": "design-reference-research",
       "title": "Design reference research",
       "purpose": "Researches comparable products and collects references into an evidence ledger and brief, so design decisions come from what works rather than what’s fashionable.",
-      "description": "Research interface references into an evidence ledger and implementation brief. Use before design or redesign when references or benchmark evidence should drive direction.",
+      "description": "Research interface references into an evidence ledger and implementation brief, and, when asked to build, match a chosen reference through a scored review loop. Use before design or redesign when references or benchmark evidence should drive direction.",
       "tasks": [
         "design"
       ],
@@ -1491,7 +1491,8 @@
       "whenToUse": [
         "You are about to design or redesign something and want evidence first.",
         "The team disagrees about direction and needs references to compare.",
-        "You want patterns from real products, not gallery trends."
+        "You want patterns from real products, not gallery trends.",
+        "You want a build to match a chosen reference, checked section by section until it does."
       ],
       "avoid": null,
       "requirements": null,
@@ -1508,9 +1509,9 @@
         "frontend-design",
         "ui-ux-designer"
       ],
-      "version": "a52ca560f5b9a552bcddf72d22a970d8fd9229227467f5170bf6a4e6900aa8cb",
-      "fileCount": 5,
-      "totalBytes": 24399,
+      "version": "9f7a38509c30e410dfb4062f2ba1c0a2b37724303f0057be7d6e3c1792edfdde",
+      "fileCount": 6,
+      "totalBytes": 32295,
       "files": [
         {
           "path": "agents/openai.yaml",
@@ -1521,6 +1522,11 @@
           "path": "references/pattern-atlas.md",
           "sha256": "c4b5ab88259601e476ee0623336017817bca6ae9327bcde13870ef78b1cd9461",
           "size": 5093
+        },
+        {
+          "path": "references/reference-match-loop.md",
+          "sha256": "598c59c43035acbf3e625c0bc3358574bc38a77cae16c27dc5cbcfc92d2bf802",
+          "size": 6954
         },
         {
           "path": "references/responsive-matrix.md",
@@ -1534,8 +1540,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "8a913befebfe98acc3d8f9b1e4f4d100426f2994ace3f144163c78d1597d7a9c",
-          "size": 5912
+          "sha256": "2076b210b6a0ab7d655b282b316f3401cb5f2ce43a99b073e9501e62ff9a979d",
+          "size": 6854
         }
       ]
     },
@@ -3231,7 +3237,7 @@
       "name": "yeknal-slopscan",
       "slug": "slopscan",
       "title": "Slop scan",
-      "purpose": "Scans a codebase locally for AI-slop indicators such as stock marketing copy, placeholder text, gradient headline text, decorative emoji, stock icon sets and kit default colors, and writes a report that explains each finding, the class it falls into, and how to fix it.",
+      "purpose": "Scans a codebase locally for AI-slop indicators such as stock marketing copy, placeholder text, gradient headline text, decorative emoji, stock icon sets and kit default colors, checks the site floor a web project needs before its pages mean anything, and writes a report that explains each finding, the class it falls into, and how to fix it.",
       "description": "Scan a codebase locally for AI-slop signs such as stock marketing copy, placeholder text, gradient headline text, decorative emoji, and template leftovers, then act on the report. Use before a launch or when a project reads as generic.",
       "tasks": [
         "design",
@@ -3262,14 +3268,14 @@
         "redesign-existing-projects",
         "review"
       ],
-      "version": "7da62fcb71c4b5dc2b7513c742cc6acad3e2ddac8dee4690c6588a5690164541",
+      "version": "c5d49327233d92cf8a4d8a7710d03ecc93b3f1d8e60f85cbe5e889890ae0d5a8",
       "fileCount": 1,
-      "totalBytes": 6974,
+      "totalBytes": 7505,
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "b51be6ffde0c20683ad62996b599f4adf7402a589ec0190888f625df5b50c7dc",
-          "size": 6974
+          "sha256": "31a9ecfdb66d078c0fd2a208ecb887f528e7ac5f049690aab7ad50309cca82db",
+          "size": 7505
         }
       ]
     },
@@ -3413,9 +3419,9 @@
         "frontend-design",
         "break-ui"
       ],
-      "version": "dc8ed4bd88c0d5db87007ee7c8c78c8a3287236fceaa2e0f6e98fbbb17ae552f",
+      "version": "9b163af025a856816882a5600745344ba647446a1ccd9a8cf3e2935e7d28253a",
       "fileCount": 14,
-      "totalBytes": 106460,
+      "totalBytes": 106670,
       "files": [
         {
           "path": "references/accessibility-design.md",
@@ -3484,8 +3490,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "718ad378624571441f2168aa62eb12fbe307bb9a0c5464934a447b300913efa5",
-          "size": 30955
+          "sha256": "304cd8875a70c27c2d3c9840f853d9e2c05abc5c783847664a361bcd1dcad77b",
+          "size": 31165
         }
       ]
     },
@@ -3559,5 +3565,5 @@
       ]
     }
   ],
-  "snapshotHash": "635ac83613ab8f2eee51086374035fafdc1923b00abfb96536754de99af3f520"
+  "snapshotHash": "3510b44a1f2efbeacd832ecfb6557673a48ae39a5965a7489c9011481fa033cd"
 }
