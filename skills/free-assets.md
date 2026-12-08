@@ -3,7 +3,7 @@
 > Finds free-to-use images, archival media, 3D models, textures and HDRIs from sources that need no account, checks the license on each item's own page, and records every file in a ledger that drives the credits the product owes.
 
 Canonical: https://tryraisins.dev/skills/free-assets/
-Source revision: ee9962d
+Source revision: c3a8cde
 
 Source free-to-use images, archival media, 3D models, textures, HDRIs and game assets from sources that need no account or payment, verify each item's license, and keep a per-asset ledger with the attribution it owes. Use when a build, scene or video needs real assets that are not bought, generated or scraped.
 
@@ -29,13 +29,13 @@ Outcome: It searches CC0 sources first, confirms each file's license on its own 
 Install the Agent Skill "yeknal-free-assets" for all my projects.
 
 Source, pinned to a published revision (1 file):
-https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-free-assets
+https://github.com/tryraisins/MD_Files/tree/c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0/skills/yeknal-free-assets
 File list with SHA-256 hashes: https://tryraisins.dev/skills/free-assets/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-free-assets/
-   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
+   git -C yeknal-skill-src checkout c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0
 2. Copy skills/yeknal-free-assets into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-free-assets or ~/.claude/skills/yeknal-free-assets, so it is available in every project.
 3. If a yeknal-free-assets folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that the file matches its listed hash, then delete the temporary yeknal-skill-src checkout.
@@ -53,4 +53,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/free-assets/files.j
 
 ## Source
 
-- [yeknal-free-assets on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-free-assets)
+- [yeknal-free-assets on GitHub](https://github.com/tryraisins/MD_Files/tree/c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0/skills/yeknal-free-assets)

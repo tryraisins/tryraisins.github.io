@@ -3,7 +3,7 @@
 > Reads code or a whole system for real defects, regressions and maintainability risks, then sorts what it finds by severity and effort.
 
 Canonical: https://tryraisins.dev/skills/review/
-Source revision: ee9962d
+Source revision: c3a8cde
 
 Review code or systems for concrete defects, regressions, and maintainability risks when the user requests a quality assessment or code review. Not for vulnerability hunting or security audits.
 
@@ -25,13 +25,13 @@ Outcome: It reports concrete defects with locations and reasons, ranked by sever
 Install the Agent Skill "yeknal-review" for all my projects.
 
 Source, pinned to a published revision (1 file):
-https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-review
+https://github.com/tryraisins/MD_Files/tree/c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0/skills/yeknal-review
 File list with SHA-256 hashes: https://tryraisins.dev/skills/review/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-review/
-   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
+   git -C yeknal-skill-src checkout c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0
 2. Copy skills/yeknal-review into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-review or ~/.claude/skills/yeknal-review, so it is available in every project.
 3. If a yeknal-review folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that the file matches its listed hash, then delete the temporary yeknal-skill-src checkout.
@@ -48,4 +48,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/review/files.json
 
 ## Source
 
-- [yeknal-review on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-review)
+- [yeknal-review on GitHub](https://github.com/tryraisins/MD_Files/tree/c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0/skills/yeknal-review)

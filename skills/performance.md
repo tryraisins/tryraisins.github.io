@@ -3,7 +3,7 @@
 > Measures startup, screen navigation, content loading, scrolling and layout shift on a throttled production build, finds the real bottleneck, then proves each fix with before and after benchmarks rather than intuition.
 
 Canonical: https://tryraisins.dev/skills/performance/
-Source revision: ee9962d
+Source revision: c3a8cde
 
 Make an app faster and steadier by measuring startup, navigation, content load, scroll, and layout shift, fixing the real bottleneck, and proving each win with before and after numbers. Use when an app feels slow to start, to change screens, to fill in, or to scroll, or when content jumps as it loads.
 
@@ -31,13 +31,13 @@ Outcome: It records a cold production baseline on a throttled device, traces the
 Install the Agent Skill "yeknal-performance" for all my projects.
 
 Source, pinned to a published revision (10 files):
-https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-performance
+https://github.com/tryraisins/MD_Files/tree/c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0/skills/yeknal-performance
 File list with SHA-256 hashes: https://tryraisins.dev/skills/performance/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-performance/
-   git -C yeknal-skill-src checkout ee9962d8d25769041ac67d184eb3c3350f5b36f0
+   git -C yeknal-skill-src checkout c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0
 2. Copy skills/yeknal-performance into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-performance or ~/.claude/skills/yeknal-performance, so it is available in every project.
 3. If a yeknal-performance folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 10 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -65,4 +65,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/performance/files.j
 
 ## Source
 
-- [yeknal-performance on GitHub](https://github.com/tryraisins/MD_Files/tree/ee9962d8d25769041ac67d184eb3c3350f5b36f0/skills/yeknal-performance)
+- [yeknal-performance on GitHub](https://github.com/tryraisins/MD_Files/tree/c3a8cdeeb39d787ce2fa55616066f0ad96c6ecc0/skills/yeknal-performance)
