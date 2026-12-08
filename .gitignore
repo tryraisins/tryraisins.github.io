@@ -39,3 +39,6 @@ yarn-error.log*
 
 # Playwright CLI local artifacts
 .playwright-cli/
+
+# Claude browser tool artifacts
+.playwright-mcp/
