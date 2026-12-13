@@ -2,14 +2,14 @@
 
 > TryRaisins is a software engineer whose work is used by FTSE 100 companies on four continents, building web products, developer tools and open-source projects, mostly with Next.js, Node.js and Python.
 
-The library has 60 agent skills, and every one has a page and a markdown version at the same path with a `.md` suffix so an agent does not have to parse HTML.
+The library has 61 agent skills, and every one has a page and a markdown version at the same path with a `.md` suffix so an agent does not have to parse HTML.
 
-Source revision: c3a8cde. Repository: https://github.com/tryraisins/MD_Files. Contact: tryraisins@gmail.com.
+Source revision: 933186d. Repository: https://github.com/tryraisins/MD_Files. Contact: tryraisins@gmail.com.
 
 ## Pages
 
 - [Portfolio](https://tryraisins.dev/index.md): the projects, the stack, and how to get in touch.
-- [Agent skills](https://tryraisins.dev/skills.md): 60 free agent skills for coding agents, grouped by task.
+- [Agent skills](https://tryraisins.dev/skills.md): 61 free agent skills for coding agents, grouped by task.
 - [Skills source on GitHub](https://github.com/tryraisins/MD_Files): the files each skill installs.
 - [yeknal on npm](https://www.npmjs.com/package/yeknal): the command-line tool that installs the same skills.
 
@@ -35,6 +35,7 @@ Source revision: c3a8cde. Repository: https://github.com/tryraisins/MD_Files. Co
 - [Brand kit images](https://tryraisins.dev/skills/brandkit.md): Generates polished brand-guideline boards, logo systems and identity presentations as images, with deliberate composition and sparse typography.
 - [Break UI](https://tryraisins.dev/skills/break-ui.md): Stress-tests a screen with realistic worst-case data, such as long names, missing fields, huge counts and non-Latin text, and reports every break with its fix.
 - [Changelog entries](https://tryraisins.dev/skills/add-changelog.md): Adds or updates a Keep a Changelog entry based on the changes and history that can actually be verified, so release notes describe what shipped.
+- [Code film](https://tryraisins.dev/skills/code-film.md): Builds films drawn entirely in code, from canvas and three.js to headless Blender, renders them frame by frame to MP4, and measures the result for freezes, loop seams, hero size and loudness instead of trusting stills.
 - [Code graph](https://tryraisins.dev/skills/code-graph.md): Builds a local, model-free index of a repository and answers with a small ranked slice, so an unfamiliar codebase can be entered in one call instead of many searches.
 - [Commit, push and open a PR](https://tryraisins.dev/skills/yeet.md): Stages, commits, pushes and opens a GitHub pull request in one flow using the GitHub CLI.
 - [Content and SEO](https://tryraisins.dev/skills/content-seo.md): Guides useful content and search visibility together, from keyword patterns and page briefs to metadata, structured data, sitemaps, local search, earned links and AI citations.

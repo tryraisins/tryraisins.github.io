@@ -1,9 +1,9 @@
 # Agent skills
 
-> 60 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
+> 61 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
 
 Canonical: https://tryraisins.dev/skills/
-Source revision: c3a8cde
+Source revision: 933186d
 
 ## How to install
 
@@ -56,6 +56,7 @@ Each skill page carries an install prompt pinned to a published revision, with a
 - [Web animation](https://tryraisins.dev/skills/animate.md): Adds purposeful, accessible motion to components, pages, scrolling, gestures, SVG and canvas, with sensible timing and a reduced-motion fallback.
 - [Animation in Expo](https://tryraisins.dev/skills/animate-expo.md): Builds animation for React Native and Expo apps with Reanimated, Gesture Handler, Expo Router and haptics, making the decisions that decide whether motion feels right on a device.
 - [Apple-style interface design](https://tryraisins.dev/skills/apple-design.md): Brings Apple’s approach to fluid, physical motion and interface design to the web, from springs and interruptible gestures to materials, depth and typography.
+- [Code film](https://tryraisins.dev/skills/code-film.md): Builds films drawn entirely in code, from canvas and three.js to headless Blender, renders them frame by frame to MP4, and measures the result for freezes, loop seams, hero size and loudness instead of trusting stills.
 - [Find animation opportunities](https://tryraisins.dev/skills/find-animation-opportunities.md): Looks through a codebase or interface for places that should animate and rejects those that shouldn’t, proposing motion with exact values but changing nothing.
 - [Frame-based motion](https://tryraisins.dev/skills/oil-motion.md): Designs and builds scrubbable web animation made from generated or captured frames and driven by scroll, pointer, touch or data, for moments ordinary CSS can’t express.
 - [Improve animations](https://tryraisins.dev/skills/improve-animations.md): Surveys an app’s existing motion like a senior motion designer would, then writes a prioritised audit with self-contained plans that other agents can carry out.
