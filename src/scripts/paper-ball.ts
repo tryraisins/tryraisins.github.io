@@ -33,11 +33,14 @@ export const PAPER_TIMING = { rest: 220, unfold: 1600 };
 // Milliseconds from the start of the reveal. The stages overlap so the motion
 // never stops between them.
 const STAGES = {
-  grip: [0, 150],       // the ball is squeezed before it is let go
-  release: [110, 600],  // the hand opens and the wad springs loose
-  open: [280, 540],     // when the flaps start to swing out, first to last
-  turn: [160, 950],     // the sheet turns square to the viewer
-  smooth: [950, 1600],  // a palm sweeps across and presses the creases down
+  grip: [0, 170],       // the ball is squeezed before it is let go
+  release: [120, 860],  // the hand opens and the wad springs loose
+  open: [200, 760],     // when the flaps start to swing out, first to last
+  turn: [160, 1050],    // the sheet turns square to the viewer
+  // A palm sweeps across and presses the creases down. It is timed to end
+  // past `unfold`: its band has crossed the whole sheet by then, and ending it
+  // exactly at the cut left the last few hundred ms standing still.
+  smooth: [820, 1700],
 } as const;
 
 const HINGES = 8;
@@ -48,17 +51,19 @@ const HINGE_PASSES = 4;
 const CAGE_PASSES = 2;
 // A flap swinging open is a damped spring: it starts slowly, swings a little
 // past where it will rest and settles. Per second.
-const SWING = { decay: 5.0, rate: 5.2 };
+const SWING = { decay: 4.0, rate: 4.4 };
 // Width of the palm's sweep, as a share of the sheet.
 const SWEEP_WIDTH = 0.24;
 
 // Crease depth as a share of the ball's radius, and how much of the full
 // crease shading shows: balled up, opened out, and smoothed. Paper that has
 // been balled up never goes back to neat, so part of every crease stays.
-const PAPER_DEPTH = { ball: 0.07, open: 0.14, rest: 0.07 };
+// The pressed sheet keeps a light residue, so its fade onto the clean page
+// beneath reads as the last of the creases settling rather than a swap.
+const PAPER_DEPTH = { ball: 0.07, open: 0.14, rest: 0.045 };
 // How round a fold is, as a share of the ball's radius.
 const FOLD_SOFT = 0.025;
-const PAPER_SHADE = { open: 0.45, rest: 0.28 };
+const PAPER_SHADE = { open: 0.45, rest: 0.17 };
 
 // Facet layers, coarse to fine. Each is a field of cells whose centres rise or
 // sink into flat-sided pyramids, so the sheet breaks into planar facets with
@@ -615,15 +620,20 @@ export function mountPaperBall(): void {
   const openPose = (ms: number, t: number): Pose => {
     const idle = idlePose(t);
     const grip = easeOut(stage(ms, STAGES.grip));
-    const sweep = easeInOut(stage(ms, STAGES.smooth));
+    // A gentle sine ease: a cubic one crossed the sheet in a quick flick and
+    // left the rest of the stage standing still.
+    const sweep = 0.5 - 0.5 * Math.cos(Math.PI * stage(ms, STAGES.smooth));
     const front = -SWEEP_WIDTH + (1 + 2 * SWEEP_WIDTH) * sweep;
 
     // The hand: each face eases off, then is gone.
+    // Its reach grows on an S-curve rather than a late cubic, so the paper it
+    // was holding spreads across the screen steadily instead of in one burst
+    // at the end of the release.
     let letGo = 0;
     const out = cage.map((face, j) => {
       const r = clamp01((ms - STAGES.release[0] - face.at) / releaseMs);
       letGo += r / CAGE;
-      return r >= 1 ? 1e7 : idle.cage[j] + radius * (0.28 * easeOutBack(Math.min(1, r * 2.2)) + 9 * r * r * r);
+      return r >= 1 ? 1e7 : idle.cage[j] + radius * (0.28 * easeOutBack(Math.min(1, r * 2.2)) + 9 * Math.pow(easeInOut(r), 1.6));
     });
 
     // The flaps: each swings from shut to ajar, and the palm presses it flat
