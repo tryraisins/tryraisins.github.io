@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "repository": "tryraisins/MD_Files",
-  "sourceRevision": "d12dfa4d0d50907c5c9e329806833b5fc685719e",
-  "catalogCommit": "0ada36a9f121e61f7652e27722a8bccbb6cd00ed",
-  "cliVersion": "2.15.2",
+  "sourceRevision": "fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80",
+  "catalogCommit": "b6177ebf35620a580d51910d3bd08670479e9844",
+  "cliVersion": "2.15.3",
   "counts": {
     "skills": 59,
     "internal": 6
@@ -3629,5 +3629,5 @@
       ]
     }
   ],
-  "snapshotHash": "e5de2dd50d4e094c6059334f2fc20fddbff5d2097eeb42465cb493e5dbf5da08"
+  "snapshotHash": "4e389a78facc34211afb9ccde6ac8086680f8fe967de18601fb1c33a437d8ee7"
 }
