@@ -3,7 +3,7 @@
 > Handles status, diffs, branches, commits, merges and pushes while leaving unrelated work in your checkout alone.
 
 Canonical: https://tryraisins.dev/skills/git/
-Source revision: 933186d
+Source revision: 99c1b14
 
 Run the specific Git operation the user asked for while preserving unrelated work: status, diff, branch, commit, merge, history, or push. Not the full delivery flow, which is `yeknal-finalize`.
 
@@ -25,13 +25,13 @@ Outcome: It stages just those files, writes a clear commit message, creates the 
 Install the Agent Skill "yeknal-git" for all my projects.
 
 Source, pinned to a published revision (1 file):
-https://github.com/tryraisins/MD_Files/tree/933186df29a52eeca971a31dfd95cf332c773bdb/skills/yeknal-git
+https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-git
 File list with SHA-256 hashes: https://tryraisins.dev/skills/git/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-git/
-   git -C yeknal-skill-src checkout 933186df29a52eeca971a31dfd95cf332c773bdb
+   git -C yeknal-skill-src checkout 99c1b149ec37a757ff0749727cb5edb2499ee8d3
 2. Copy skills/yeknal-git into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-git or ~/.claude/skills/yeknal-git, so it is available in every project.
 3. If a yeknal-git folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that the file matches its listed hash, then delete the temporary yeknal-skill-src checkout.
@@ -48,4 +48,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/git/files.json
 
 ## Source
 
-- [yeknal-git on GitHub](https://github.com/tryraisins/MD_Files/tree/933186df29a52eeca971a31dfd95cf332c773bdb/skills/yeknal-git)
+- [yeknal-git on GitHub](https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-git)

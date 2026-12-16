@@ -3,7 +3,7 @@
 > 61 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
 
 Canonical: https://tryraisins.dev/skills/
-Source revision: 933186d
+Source revision: 99c1b14
 
 ## How to install
 
