@@ -1,50 +1,50 @@
 {
   "name": "yeknal-design-reference-research",
-  "sourceRevision": "d12dfa4d0d50907c5c9e329806833b5fc685719e",
-  "source": "https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research",
+  "sourceRevision": "fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80",
+  "source": "https://github.com/tryraisins/MD_Files/tree/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research",
   "fileCount": 7,
   "files": [
     {
       "path": "agents/openai.yaml",
       "sha256": "029067613a8dc73bf3ec65c28a14df43a031dba25ad9edc52ce36f66cd2b77b7",
       "size": 283,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/agents/openai.yaml"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/agents/openai.yaml"
     },
     {
       "path": "references/flow-teardown.md",
       "sha256": "d51d8832378c4452e7169d7443ca0bb8c59c81270bc1be13bc2a95beb2ba5f50",
       "size": 6191,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/references/flow-teardown.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/references/flow-teardown.md"
     },
     {
       "path": "references/pattern-atlas.md",
       "sha256": "5fb18f336714526bec0d6d8696d9a03f70efb36407c9eaa9c54b0c36ba80d5ab",
       "size": 5179,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/references/pattern-atlas.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/references/pattern-atlas.md"
     },
     {
       "path": "references/reference-match-loop.md",
       "sha256": "34ec5b63167c5d42aeb8fe59a5d2656f7c453477d96153258493defcfdb45165",
       "size": 9458,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/references/reference-match-loop.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/references/reference-match-loop.md"
     },
     {
       "path": "references/responsive-matrix.md",
       "sha256": "1bf95d27be3258bebc50ea5a88ff85f20ac74d2f62f516dca3b7d31376a10272",
       "size": 3728,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/references/responsive-matrix.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/references/responsive-matrix.md"
     },
     {
       "path": "references/source-atlas.md",
       "sha256": "8440e4fec5f9304c3f69ad67e75a69c6d7aedb6f0fa11329ec28340eaeb96a09",
       "size": 9984,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/references/source-atlas.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/references/source-atlas.md"
     },
     {
       "path": "SKILL.md",
       "sha256": "7ea7b68419eb912fd095981d2ae34bdb71b26eb252c0a0112ad4a62c525f9f92",
       "size": 7171,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research/SKILL.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-design-reference-research/SKILL.md"
     }
   ]
 }

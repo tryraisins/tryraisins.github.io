@@ -1,20 +1,20 @@
 {
   "name": "yeknal-oil-motion",
-  "sourceRevision": "d12dfa4d0d50907c5c9e329806833b5fc685719e",
-  "source": "https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-oil-motion",
+  "sourceRevision": "fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80",
+  "source": "https://github.com/tryraisins/MD_Files/tree/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-oil-motion",
   "fileCount": 2,
   "files": [
     {
       "path": "LICENSE.txt",
       "sha256": "58812edfd7eacc4396b64739c1591de41a6f4bf0cb9c5a82d1ef7b804a045d2c",
       "size": 1069,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-oil-motion/LICENSE.txt"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-oil-motion/LICENSE.txt"
     },
     {
       "path": "SKILL.md",
       "sha256": "f761fffc29d0c3f469254ef51c8376754813b118bf5d683fa534efa2355fef9a",
       "size": 10066,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-oil-motion/SKILL.md"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/fdef0d27e9eb4aed6d0704e8ec71076bde5c6b80/skills/yeknal-oil-motion/SKILL.md"
     }
   ]
 }
