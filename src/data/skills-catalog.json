@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "repository": "tryraisins/MD_Files",
-  "sourceRevision": "99c1b149ec37a757ff0749727cb5edb2499ee8d3",
-  "catalogCommit": "35b7a117dd8bc4f778975dac0dcef6275c9e5338",
+  "sourceRevision": "d12dfa4d0d50907c5c9e329806833b5fc685719e",
+  "catalogCommit": "0ada36a9f121e61f7652e27722a8bccbb6cd00ed",
   "cliVersion": "2.15.2",
   "counts": {
-    "skills": 61,
+    "skills": 59,
     "internal": 6
   },
   "tasks": [
@@ -19,7 +19,7 @@
       "id": "design",
       "label": "Design interfaces",
       "description": "Visual direction, layout, components and interface quality.",
-      "count": 22
+      "count": 20
     },
     {
       "id": "motion",
@@ -91,6 +91,14 @@
     }
   ],
   "redirects": [
+    {
+      "from": "design-taste-frontend",
+      "to": "frontend-design"
+    },
+    {
+      "from": "high-end-visual-design",
+      "to": "frontend-design"
+    },
     {
       "from": "test-audit",
       "to": "legacy-sweep"
@@ -187,8 +195,8 @@
       "name": "yeknal-frontend-design",
       "slug": "frontend-design",
       "title": "Frontend design",
-      "purpose": "Sets a distinctive visual direction for new or heavily reshaped UI, from typography and composition to palette, interface copy, and where the visual richness goes.",
-      "description": "Create distinctive visual direction for new or substantially reshaped UI. Use for typography, composition, palette, interface copy, and anti-generic frontend design.",
+      "purpose": "Sets a distinctive visual direction for new or heavily reshaped UI, from product screens to landing pages, portfolios and showcase art direction, covering typography, composition, palette, interface copy and where the visual richness goes.",
+      "description": "Set a distinctive visual direction for new or heavily reshaped UI, from product screens to landing and launch pages, portfolios, and art-directed showcase or editorial work. Use for typography, composition, palette, interface copy, and anti-generic design. For an existing product use `yeknal-redesign-existing-projects`.",
       "tasks": [
         "design"
       ],
@@ -196,29 +204,31 @@
       "compatibility": false,
       "internal": false,
       "whenToUse": [
-        "You are designing a new screen or product surface.",
+        "You are designing a new screen, product surface or landing page.",
         "A design looks generic and needs a clear point of view.",
+        "The brief asks for showcase-level art direction for a launch or portfolio piece.",
         "Typography, colour and layout need to work as one system."
       ],
-      "avoid": null,
+      "avoid": "For an existing product, use Redesign an existing product instead. It does not raise everyday screens to showcase ambition unless the brief asks.",
       "requirements": null,
       "example": {
         "ask": "Design the pricing page so it doesn’t look like every other SaaS template.",
         "outcome": "It sets a visual direction from the product’s content, picks type and colour roles and builds the page with real copy."
       },
       "attribution": {
-        "credit": "Adapted from Anthropic’s frontend-design skill. Its library guidance credits Rare UI, which requires attribution if you install one of its components.",
-        "license": "Apache-2.0",
+        "credit": "Adapted from Anthropic’s frontend-design skill (Apache-2.0). Its marketing-page and showcase references, dials and techniques are adapted from Leonxlnx’s taste-skill collection (MIT). Its library guidance credits Rare UI, which requires attribution if you install one of its components.",
+        "license": "Apache-2.0 and MIT",
         "sourceUrl": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
       },
       "related": [
         "ui-quality-baseline",
         "design-reference-research",
-        "redesign-existing-projects"
+        "redesign-existing-projects",
+        "product-scenes"
       ],
-      "version": "dfda5048487118fbcf7efb818070fa3e1ff07c4f12d1a9aa75cc97f1e56f6d5c",
-      "fileCount": 3,
-      "totalBytes": 19122,
+      "version": "95837e762d61704cbae90c44e0f983bdd5168a050b7e093f45b0642ad30c51cf",
+      "fileCount": 8,
+      "totalBytes": 45604,
       "files": [
         {
           "path": "agents/openai.yaml",
@@ -226,14 +236,39 @@
           "size": 326
         },
         {
+          "path": "LICENSE-taste-skill.txt",
+          "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+          "size": 1065
+        },
+        {
           "path": "LICENSE.txt",
           "sha256": "b87a529a13d5294f97bb847936a82f39e4f8adae2425a3a5fb5f1a7b75d43e6a",
           "size": 10775
         },
         {
+          "path": "references/advanced-techniques.md",
+          "sha256": "32a84a5860d08ed649c87221e0a7b04ff8d0f61f34f8c1a740f8080874d047f1",
+          "size": 6715
+        },
+        {
+          "path": "references/dials-and-arsenal.md",
+          "sha256": "5b4372fd3fa50b4fbf2b0c1af11c0216793534e701ff98da5f305e817b469728",
+          "size": 7270
+        },
+        {
+          "path": "references/marketing-pages.md",
+          "sha256": "99f3d1a68ef50640cc37ffbd38add729d412d10fdb8061ce7a79c82335f12af3",
+          "size": 4943
+        },
+        {
+          "path": "references/showcase-direction.md",
+          "sha256": "c6a2e002801821c044a143c64cd4712db660a2e45b139b2e0a7042ee5e96782c",
+          "size": 4053
+        },
+        {
           "path": "SKILL.md",
-          "sha256": "3f655c86337639283b0b6bd234b3df2db5ac69aa0159c4332924e1c252d6d620",
-          "size": 8021
+          "sha256": "9d0002a83ea50e10475ae904240491082ebdbed0599e7881cfbb3510ce33aae8",
+          "size": 10457
         }
       ]
     },
@@ -1682,64 +1717,6 @@
       ]
     },
     {
-      "name": "yeknal-design-taste-frontend",
-      "slug": "design-taste-frontend",
-      "title": "Design taste for the web",
-      "purpose": "Designs and builds expressive landing pages, portfolios and marketing sites from real product evidence instead of reusable AI layouts.",
-      "description": "Design and build expressive landing pages, portfolios, and marketing interfaces from product evidence instead of reusable AI recipes, including showcase-level art direction. For an existing product use `yeknal-redesign-existing-projects`.",
-      "tasks": [
-        "design"
-      ],
-      "featuredRank": -1,
-      "compatibility": false,
-      "internal": false,
-      "whenToUse": [
-        "A new web experience needs distinctive art direction and working code.",
-        "You want a landing page that doesn’t look like a template.",
-        "The brand has a story the layout should carry."
-      ],
-      "avoid": "For an existing product, use Redesign an existing product instead.",
-      "requirements": null,
-      "example": {
-        "ask": "Design and build a launch page for our note-taking app that feels like ours.",
-        "outcome": "It pulls the visual direction from the product itself, then builds a responsive page with real copy and states."
-      },
-      "attribution": {
-        "credit": "Adapted from Leonxlnx’s taste-skill collection.",
-        "license": "MIT",
-        "sourceUrl": "https://github.com/leonxlnx/taste-skill"
-      },
-      "related": [
-        "frontend-design",
-        "high-end-visual-design"
-      ],
-      "version": "57afd420ea26d4f736964eb1e54fd9fb8688b19c1b648226d588b7e181aa98f0",
-      "fileCount": 4,
-      "totalBytes": 22545,
-      "files": [
-        {
-          "path": "LICENSE.txt",
-          "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-          "size": 1065
-        },
-        {
-          "path": "references/dials-and-arsenal.md",
-          "sha256": "528dfaba52d98475b1e19a831c8fc543fee854b55214c1a78fdaa53374d9eaa0",
-          "size": 7252
-        },
-        {
-          "path": "references/patterns-redesign-and-sources.md",
-          "sha256": "f3e205d926dd0919c5514e326567f47505a9ce0da9826427b86b2d0a5a66ba97",
-          "size": 6509
-        },
-        {
-          "path": "SKILL.md",
-          "sha256": "8fec5fe0784c07986c8a47bef9e237f61397c22928419ebe95af1226bcf0ace7",
-          "size": 7719
-        }
-      ]
-    },
-    {
       "name": "yeknal-domain-modeling",
       "slug": "domain-modeling",
       "title": "Domain modeling",
@@ -2070,54 +2047,6 @@
           "path": "SKILL.md",
           "sha256": "fb11e5a51092d9a7f8a35e68691e23674c4eeb6bfcd10c0734ecabd3df3bf427",
           "size": 4005
-        }
-      ]
-    },
-    {
-      "name": "yeknal-high-end-visual-design",
-      "slug": "high-end-visual-design",
-      "title": "High-end visual design",
-      "purpose": "Creates art-directed, showcase-level web interfaces with a product-specific visual idea, expressive type, deliberate composition and considered motion.",
-      "description": "Create premium, art-directed web interfaces with a product-specific visual thesis, expressive type, deliberate composition, material, imagery, and motion. Use only for showcase-level or agency-style briefs.",
-      "tasks": [
-        "design"
-      ],
-      "featuredRank": -1,
-      "compatibility": false,
-      "internal": false,
-      "whenToUse": [
-        "The brief explicitly asks for agency, editorial or experimental quality.",
-        "A launch or showcase page needs a strong visual idea.",
-        "Ordinary product styling isn’t enough for this piece."
-      ],
-      "avoid": "For everyday product UI, use Frontend design instead.",
-      "requirements": null,
-      "example": {
-        "ask": "Art-direct the launch page for our camera app as if it were a magazine feature.",
-        "outcome": "It develops a visual thesis from the product, then builds a page with editorial type, imagery and restrained motion."
-      },
-      "attribution": {
-        "credit": "Adapted from Leonxlnx’s taste-skill collection.",
-        "license": "MIT",
-        "sourceUrl": "https://github.com/leonxlnx/taste-skill"
-      },
-      "related": [
-        "design-taste-frontend",
-        "frontend-design"
-      ],
-      "version": "ba8586138e076bfed55b0e3aa05a00929578b4c65d954681d0dd35c40cbb73db",
-      "fileCount": 2,
-      "totalBytes": 7234,
-      "files": [
-        {
-          "path": "LICENSE.txt",
-          "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-          "size": 1065
-        },
-        {
-          "path": "SKILL.md",
-          "sha256": "dc5296d8e434caf2ed2b0f25f6f51830fe63f8c9bf4e9f98f0949e0d3f4e53bc",
-          "size": 6169
         }
       ]
     },
@@ -2749,14 +2678,14 @@
         "sourceUrl": "https://github.com/benjitaylor/skills/tree/main/stageshow"
       },
       "related": [
-        "design-taste-frontend",
+        "frontend-design",
         "brandkit",
         "pick-ui-library",
         "animate"
       ],
-      "version": "0686f54c656fdd6419fb84be37112bb1f9cdf18bd4c11e392d7be346b82c96c9",
+      "version": "c33cf83886732985489581ee35498cc712a382184d0cf92fb04e57954b1d9213",
       "fileCount": 3,
-      "totalBytes": 24264,
+      "totalBytes": 24293,
       "files": [
         {
           "path": "references/scene-composition.md",
@@ -2770,8 +2699,8 @@
         },
         {
           "path": "SKILL.md",
-          "sha256": "1e0a90471fed9b52a96d7ce1e7c9d3f6639ddd80a6b8b351e6ce69c45944dd5d",
-          "size": 10418
+          "sha256": "4dcb2d13f33e2653a7af2df6c97799dcfcaf34dbd2ea982ac28bb0f0c2583c89",
+          "size": 10447
         }
       ]
     },
@@ -3700,5 +3629,5 @@
       ]
     }
   ],
-  "snapshotHash": "6e2f319edd1756c71ce0ce7339fe543c2dc9019dc0dec138680198f20e2c74c5"
+  "snapshotHash": "e5de2dd50d4e094c6059334f2fc20fddbff5d2097eeb42465cb493e5dbf5da08"
 }
