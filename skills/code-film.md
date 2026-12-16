@@ -3,7 +3,7 @@
 > Builds films drawn entirely in code, from canvas and three.js to headless Blender, renders them frame by frame to MP4, and measures the result for freezes, loop seams, hero size and loudness instead of trusting stills.
 
 Canonical: https://tryraisins.dev/skills/code-film/
-Source revision: 99c1b14
+Source revision: d12dfa4
 
 Build and verify films drawn entirely in code (HTML canvas, three.js, Remotion, HyperFrames or headless Blender) and rendered frame by frame to MP4: a timing file as the master clock, every frame a pure function of time, numbers instead of adjectives, and motion measured rather than judged from stills. Use for animated loops, explainers, mascot films and launch clips made without a video editor.
 
@@ -33,13 +33,13 @@ Rendering needs Playwright and ffmpeg. Blender is optional.
 Install the Agent Skill "yeknal-code-film" for all my projects.
 
 Source, pinned to a published revision (7 files):
-https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-code-film
+https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-code-film
 File list with SHA-256 hashes: https://tryraisins.dev/skills/code-film/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-code-film/
-   git -C yeknal-skill-src checkout 99c1b149ec37a757ff0749727cb5edb2499ee8d3
+   git -C yeknal-skill-src checkout d12dfa4d0d50907c5c9e329806833b5fc685719e
 2. Copy skills/yeknal-code-film into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-code-film or ~/.claude/skills/yeknal-code-film, so it is available in every project.
 3. If a yeknal-code-film folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 7 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -63,4 +63,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/code-film/files.jso
 
 ## Source
 
-- [yeknal-code-film on GitHub](https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-code-film)
+- [yeknal-code-film on GitHub](https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-code-film)

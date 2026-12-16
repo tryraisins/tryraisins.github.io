@@ -1,26 +1,56 @@
 {
   "name": "yeknal-frontend-design",
-  "sourceRevision": "99c1b149ec37a757ff0749727cb5edb2499ee8d3",
-  "source": "https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-frontend-design",
-  "fileCount": 3,
+  "sourceRevision": "d12dfa4d0d50907c5c9e329806833b5fc685719e",
+  "source": "https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design",
+  "fileCount": 8,
   "files": [
     {
       "path": "agents/openai.yaml",
       "sha256": "e12288464311eeedcec370bf7625081b3bfb429ffe4c5d34acc9cf4bfd89db79",
       "size": 326,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-frontend-design/agents/openai.yaml"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/agents/openai.yaml"
+    },
+    {
+      "path": "LICENSE-taste-skill.txt",
+      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+      "size": 1065,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/LICENSE-taste-skill.txt"
     },
     {
       "path": "LICENSE.txt",
       "sha256": "b87a529a13d5294f97bb847936a82f39e4f8adae2425a3a5fb5f1a7b75d43e6a",
       "size": 10775,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-frontend-design/LICENSE.txt"
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/LICENSE.txt"
+    },
+    {
+      "path": "references/advanced-techniques.md",
+      "sha256": "32a84a5860d08ed649c87221e0a7b04ff8d0f61f34f8c1a740f8080874d047f1",
+      "size": 6715,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/references/advanced-techniques.md"
+    },
+    {
+      "path": "references/dials-and-arsenal.md",
+      "sha256": "5b4372fd3fa50b4fbf2b0c1af11c0216793534e701ff98da5f305e817b469728",
+      "size": 7270,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/references/dials-and-arsenal.md"
+    },
+    {
+      "path": "references/marketing-pages.md",
+      "sha256": "99f3d1a68ef50640cc37ffbd38add729d412d10fdb8061ce7a79c82335f12af3",
+      "size": 4943,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/references/marketing-pages.md"
+    },
+    {
+      "path": "references/showcase-direction.md",
+      "sha256": "c6a2e002801821c044a143c64cd4712db660a2e45b139b2e0a7042ee5e96782c",
+      "size": 4053,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/references/showcase-direction.md"
     },
     {
       "path": "SKILL.md",
-      "sha256": "3f655c86337639283b0b6bd234b3df2db5ac69aa0159c4332924e1c252d6d620",
-      "size": 8021,
-      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-frontend-design/SKILL.md"
+      "sha256": "9d0002a83ea50e10475ae904240491082ebdbed0599e7881cfbb3510ce33aae8",
+      "size": 10457,
+      "url": "https://raw.githubusercontent.com/tryraisins/MD_Files/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-frontend-design/SKILL.md"
     }
   ]
 }

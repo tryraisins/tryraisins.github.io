@@ -2,14 +2,14 @@
 
 > TryRaisins is a software engineer whose work is used by FTSE 100 companies on four continents, building web products, developer tools and open-source projects, mostly with Next.js, Node.js and Python.
 
-The library has 61 agent skills, and every one has a page and a markdown version at the same path with a `.md` suffix so an agent does not have to parse HTML.
+The library has 59 agent skills, and every one has a page and a markdown version at the same path with a `.md` suffix so an agent does not have to parse HTML.
 
-Source revision: 99c1b14. Repository: https://github.com/tryraisins/MD_Files. Contact: tryraisins@gmail.com.
+Source revision: d12dfa4. Repository: https://github.com/tryraisins/MD_Files. Contact: tryraisins@gmail.com.
 
 ## Pages
 
 - [Portfolio](https://tryraisins.dev/index.md): the projects, the stack, and how to get in touch.
-- [Agent skills](https://tryraisins.dev/skills.md): 61 free agent skills for coding agents, grouped by task.
+- [Agent skills](https://tryraisins.dev/skills.md): 59 free agent skills for coding agents, grouped by task.
 - [Skills source on GitHub](https://github.com/tryraisins/MD_Files): the files each skill installs.
 - [yeknal on npm](https://www.npmjs.com/package/yeknal): the command-line tool that installs the same skills.
 
@@ -17,7 +17,7 @@ Source revision: 99c1b14. Repository: https://github.com/tryraisins/MD_Files. Co
 
 - [Implement](https://tryraisins.dev/skills/implement.md): Takes a scoped feature or fix from plan to working code while keeping the rest of the repository behaving as it did.
 - [Code review](https://tryraisins.dev/skills/review.md): Reads code or a whole system for real defects, regressions and maintainability risks, then sorts what it finds by severity and effort.
-- [Frontend design](https://tryraisins.dev/skills/frontend-design.md): Sets a distinctive visual direction for new or heavily reshaped UI, from typography and composition to palette, interface copy, and where the visual richness goes.
+- [Frontend design](https://tryraisins.dev/skills/frontend-design.md): Sets a distinctive visual direction for new or heavily reshaped UI, from product screens to landing pages, portfolios and showcase art direction, covering typography, composition, palette, interface copy and where the visual richness goes.
 - [Troubleshoot](https://tryraisins.dev/skills/troubleshoot.md): Works back from a reproducible error, failing build or slowdown to its cause before it suggests a fix.
 - [Browser automation](https://tryraisins.dev/skills/playwright.md): Lets your agent open a real browser from the terminal to click through a flow, fill forms, take screenshots and read what’s on the page, so it can show you a change working.
 - [Testing strategy](https://tryraisins.dev/skills/testing-strategy.md): Keeps verification end to end: proves behavior through the real entry point, bans new unit tests, and asks before any isolated check.
@@ -42,7 +42,6 @@ Source revision: 99c1b14. Repository: https://github.com/tryraisins/MD_Files. Co
 - [Deploy](https://tryraisins.dev/skills/deploy.md): Detects the hosting provider from repository configuration and follows that provider's deploy procedure, so an unnamed "deploy this" request has one entry point instead of four competing ones.
 - [Design reference research](https://tryraisins.dev/skills/design-reference-research.md): Researches comparable products and collects references into an evidence ledger and brief, so design decisions come from what works rather than what’s fashionable.
 - [Design system](https://tryraisins.dev/skills/design-system.md): Builds, audits, documents or migrates a product's design system: token layers, mapping hardcoded values onto tokens, component specs, drift detection and an ordered adoption plan.
-- [Design taste for the web](https://tryraisins.dev/skills/design-taste-frontend.md): Designs and builds expressive landing pages, portfolios and marketing sites from real product evidence instead of reusable AI layouts.
 - [Domain modeling](https://tryraisins.dev/skills/domain-modeling.md): Clarifies a project’s domain terms and boundaries and records the decisions in a glossary or architecture decision record.
 - [Finalize](https://tryraisins.dev/skills/finalize.md): Runs the final documentation and quality checks, summarises the diff and handles any Git publishing you asked for.
 - [Find animation opportunities](https://tryraisins.dev/skills/find-animation-opportunities.md): Looks through a codebase or interface for places that should animate and rejects those that shouldn’t, proposing motion with exact values but changing nothing.
@@ -50,7 +49,6 @@ Source revision: 99c1b14. Repository: https://github.com/tryraisins/MD_Files. Co
 - [Frame-based motion](https://tryraisins.dev/skills/oil-motion.md): Designs and builds scrubbable web animation made from generated or captured frames and driven by scroll, pointer, touch or data, for moments ordinary CSS can’t express.
 - [Free assets](https://tryraisins.dev/skills/free-assets.md): Finds free-to-use images, archival media, 3D models, textures and HDRIs from sources that need no account, checks the license on each item's own page, and records every file in a ledger that drives the credits the product owes.
 - [Frontend developer](https://tryraisins.dev/skills/frontend-developer.md): Implements or repairs accessible web interfaces in React, Vue or Angular, covering components, state, styling and browser behaviour.
-- [High-end visual design](https://tryraisins.dev/skills/high-end-visual-design.md): Creates art-directed, showcase-level web interfaces with a product-specific visual idea, expressive type, deliberate composition and considered motion.
 - [Hot-path audit](https://tryraisins.dev/skills/hot-path-audit.md): Reads the code paths that run on every request and prices the cost hiding in ordinary code: serialized I/O, whole rows and JSONB documents fetched for a few fields, repeated URL parsing and regex construction, hot keys trapped in large JSONB, and state that is really an undocumented state machine.
 - [Human-AI interface design](https://tryraisins.dev/skills/human-ai-interface-design.md): Designs AI features people can trust, covering suggestions, generation, copilots and agents, along with sources, uncertainty, approvals and recovery.
 - [Improve animations](https://tryraisins.dev/skills/improve-animations.md): Surveys an app’s existing motion like a senior motion designer would, then writes a prioritised audit with self-contained plans that other agents can carry out.

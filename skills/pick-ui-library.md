@@ -3,7 +3,7 @@
 > Recommends the right library or inspectable source registry for a frontend need from a curated list, from accessible primitives to forms, tables, rich text, charts, toasts, drag and drop and programmatic video.
 
 Canonical: https://tryraisins.dev/skills/pick-ui-library/
-Source revision: 99c1b14
+Source revision: d12dfa4
 
 Pick a frontend library or inspectable source registry from a curated list of accessible primitives, React components, forms, tables, rich text, node graphs, uploads, motion, programmatic video, charts, virtualization, drag and drop, toasts, and styling. Only runs when explicitly invoked.
 
@@ -30,13 +30,13 @@ Outcome: It compares a few candidates from its list and recommends one with reas
 Install the Agent Skill "yeknal-pick-ui-library" for all my projects.
 
 Source, pinned to a published revision (1 file):
-https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-pick-ui-library
+https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-pick-ui-library
 File list with SHA-256 hashes: https://tryraisins.dev/skills/pick-ui-library/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-pick-ui-library/
-   git -C yeknal-skill-src checkout 99c1b149ec37a757ff0749727cb5edb2499ee8d3
+   git -C yeknal-skill-src checkout d12dfa4d0d50907c5c9e329806833b5fc685719e
 2. Copy skills/yeknal-pick-ui-library into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-pick-ui-library or ~/.claude/skills/yeknal-pick-ui-library, so it is available in every project.
 3. If a yeknal-pick-ui-library folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that the file matches its listed hash, then delete the temporary yeknal-skill-src checkout.
@@ -52,4 +52,4 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/pick-ui-library/fil
 
 ## Source
 
-- [yeknal-pick-ui-library on GitHub](https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-pick-ui-library)
+- [yeknal-pick-ui-library on GitHub](https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-pick-ui-library)

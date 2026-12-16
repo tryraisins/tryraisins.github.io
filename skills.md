@@ -1,9 +1,9 @@
 # Agent skills
 
-> 61 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
+> 59 free agent skills for Claude Code, Codex, Cursor and other coding agents, grouped by the task each one serves.
 
 Canonical: https://tryraisins.dev/skills/
-Source revision: 99c1b14
+Source revision: d12dfa4
 
 ## How to install
 
@@ -28,7 +28,7 @@ Each skill page carries an install prompt pinned to a published revision, with a
 
 ## Design interfaces
 
-- [Frontend design](https://tryraisins.dev/skills/frontend-design.md): Sets a distinctive visual direction for new or heavily reshaped UI, from typography and composition to palette, interface copy, and where the visual richness goes.
+- [Frontend design](https://tryraisins.dev/skills/frontend-design.md): Sets a distinctive visual direction for new or heavily reshaped UI, from product screens to landing pages, portfolios and showcase art direction, covering typography, composition, palette, interface copy and where the visual richness goes.
 - [Redesign an existing product](https://tryraisins.dev/skills/redesign-existing-projects.md): Refreshes the look or flow of a working site or app without breaking its behaviour or the data behind it, after deciding whether the screen needs a redesign or a targeted repair.
 - [Apple-style interface design](https://tryraisins.dev/skills/apple-design.md): Brings Apple’s approach to fluid, physical motion and interface design to the web, from springs and interruptible gestures to materials, depth and typography.
 - [Brand kit images](https://tryraisins.dev/skills/brandkit.md): Generates polished brand-guideline boards, logo systems and identity presentations as images, with deliberate composition and sparse typography.
@@ -36,10 +36,8 @@ Each skill page carries an install prompt pinned to a published revision, with a
 - [Content and SEO](https://tryraisins.dev/skills/content-seo.md): Guides useful content and search visibility together, from keyword patterns and page briefs to metadata, structured data, sitemaps, local search, earned links and AI citations.
 - [Design reference research](https://tryraisins.dev/skills/design-reference-research.md): Researches comparable products and collects references into an evidence ledger and brief, so design decisions come from what works rather than what’s fashionable.
 - [Design system](https://tryraisins.dev/skills/design-system.md): Builds, audits, documents or migrates a product's design system: token layers, mapping hardcoded values onto tokens, component specs, drift detection and an ordered adoption plan.
-- [Design taste for the web](https://tryraisins.dev/skills/design-taste-frontend.md): Designs and builds expressive landing pages, portfolios and marketing sites from real product evidence instead of reusable AI layouts.
 - [Free assets](https://tryraisins.dev/skills/free-assets.md): Finds free-to-use images, archival media, 3D models, textures and HDRIs from sources that need no account, checks the license on each item's own page, and records every file in a ledger that drives the credits the product owes.
 - [Frontend developer](https://tryraisins.dev/skills/frontend-developer.md): Implements or repairs accessible web interfaces in React, Vue or Angular, covering components, state, styling and browser behaviour.
-- [High-end visual design](https://tryraisins.dev/skills/high-end-visual-design.md): Creates art-directed, showcase-level web interfaces with a product-specific visual idea, expressive type, deliberate composition and considered motion.
 - [Human-AI interface design](https://tryraisins.dev/skills/human-ai-interface-design.md): Designs AI features people can trust, covering suggestions, generation, copilots and agents, along with sources, uncertainty, approvals and recovery.
 - [Industrial brutalist UI](https://tryraisins.dev/skills/industrial-brutalist-ui.md): Designs raw, mechanical interfaces that mix Swiss print typography with terminal aesthetics: rigid grids, extreme type contrast and utilitarian colour.
 - [Minimalist UI](https://tryraisins.dev/skills/minimalist-ui.md): Designs clean editorial interfaces with warm monochrome palettes, strong typographic contrast, flat grids and restrained depth.

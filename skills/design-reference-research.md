@@ -3,7 +3,7 @@
 > Researches comparable products and collects references into an evidence ledger and brief, so design decisions come from what works rather than what’s fashionable.
 
 Canonical: https://tryraisins.dev/skills/design-reference-research/
-Source revision: 99c1b14
+Source revision: d12dfa4
 
 Research interface references into an evidence ledger and implementation brief, and, when asked to build, match a chosen reference through a scored review loop. Use before design or redesign when references or benchmark evidence should drive direction.
 
@@ -26,13 +26,13 @@ Outcome: It studies each flow, records what it saw and what it couldn’t verify
 Install the Agent Skill "yeknal-design-reference-research" for all my projects.
 
 Source, pinned to a published revision (7 files):
-https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-design-reference-research
+https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research
 File list with SHA-256 hashes: https://tryraisins.dev/skills/design-reference-research/files.json
 
 1. Fetch that exact folder, including every supporting file and license notice. One way to do it:
    git clone -c core.autocrlf=false --filter=blob:none --no-checkout https://github.com/tryraisins/MD_Files.git yeknal-skill-src
    git -C yeknal-skill-src sparse-checkout set --no-cone /skills/yeknal-design-reference-research/
-   git -C yeknal-skill-src checkout 99c1b149ec37a757ff0749727cb5edb2499ee8d3
+   git -C yeknal-skill-src checkout d12dfa4d0d50907c5c9e329806833b5fc685719e
 2. Copy skills/yeknal-design-reference-research into the user-level skills folder your agent reads, such as ~/.agents/skills/yeknal-design-reference-research or ~/.claude/skills/yeknal-design-reference-research, so it is available in every project.
 3. If a yeknal-design-reference-research folder already exists there and any file differs from the source, stop and show me the differences instead of overwriting it. Do not change or remove any other skill.
 4. Check that all 7 files match the listed hashes, then delete the temporary yeknal-skill-src checkout.
@@ -50,9 +50,9 @@ File list with SHA-256 hashes: https://tryraisins.dev/skills/design-reference-re
 
 ## Related
 
-- [Frontend design](https://tryraisins.dev/skills/frontend-design/): Sets a distinctive visual direction for new or heavily reshaped UI, from typography and composition to palette, interface copy, and where the visual richness goes.
+- [Frontend design](https://tryraisins.dev/skills/frontend-design/): Sets a distinctive visual direction for new or heavily reshaped UI, from product screens to landing pages, portfolios and showcase art direction, covering typography, composition, palette, interface copy and where the visual richness goes.
 - [UI and UX design](https://tryraisins.dev/skills/ui-ux-designer/): Designs user-centred interface systems that balance intuitive flows with a distinctive visual direction, from information architecture to interaction patterns.
 
 ## Source
 
-- [yeknal-design-reference-research on GitHub](https://github.com/tryraisins/MD_Files/tree/99c1b149ec37a757ff0749727cb5edb2499ee8d3/skills/yeknal-design-reference-research)
+- [yeknal-design-reference-research on GitHub](https://github.com/tryraisins/MD_Files/tree/d12dfa4d0d50907c5c9e329806833b5fc685719e/skills/yeknal-design-reference-research)
